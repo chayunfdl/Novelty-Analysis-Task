@@ -1,0 +1,6 @@
+label	replace by
+Supply contracts	Supply contracts
+Revenue recognition	Revenue recognition
+Revenue prediction	Revenue prediction
+Generative AI	Generative AI
+… FinBERT: A large language model for extracting information from financial text. Contemporary …	… FinBERT: A large language model for extracting information from financial text. Contemporary …

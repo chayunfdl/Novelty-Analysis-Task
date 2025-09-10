@@ -1,0 +1,3316 @@
+﻿TY  - JOUR
+AU  - Xu, G
+AU  - Ren, M
+AU  - Wang, Z
+AU  - Li, G
+TI  - MEMF: Multi-entity multimodal fusion framework for sales prediction in live streaming commerce
+JF  - Decision Support Systems
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0167923624001106
+PY  - 2024///
+AB  - … types of information in accurate sales prediction. It is found that … prediction accuracy, followed by video data and streaming … and analyzing multimodal data from live streaming platforms. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=15613219218949212007&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 13
+ER  - 
+
+TY  - JOUR
+AU  - Xu, W
+AU  - Cao, Y
+AU  - Chen, R
+TI  - A multimodal analytics framework for product sales prediction with the reputation of anchors in live streaming e-commerce
+JF  - Decision Support Systems
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0167923623001793
+PY  - 2024///
+AB  - … prediction research was mainly based on traditional e-commerce platforms that cannot be directly applied to live streaming … for product sales prediction in live streaming e-commerce. In …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 54 cites: https://scholar.google.com/scholar?cites=4191917189211365660&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 54
+ER  - 
+
+TY  - JOUR
+AU  - Xu, W
+AU  - Zhang, X
+AU  - Chen, R
+AU  - Yang, Z
+TI  - How do you say it matters? A multimodal analytics framework for product return prediction in live streaming e-commerce
+JF  - Decision Support Systems
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0167923623000593
+PY  - 2023///
+AB  - … live streaming records) are considered in our prediction model. In addition, to better study the impact of anchor speech during live streaming, … collected from Taobao live streaming. The …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 50 cites: https://scholar.google.com/scholar?cites=1335663282981195610&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 50
+ER  - 
+
+TY  - HTML
+AU  - Wang, L
+AU  - Zhang, X
+TI  - Livestream sales prediction based on an interpretable deep-learning model
+JF  - Scientific Reports
+PB  - nature.com
+UR  - https://www.nature.com/articles/s41598-024-71379-2
+UR  - https://www.nature.com/articles/s41598-024-71379-2
+PY  - 2024///
+AB  - … Regarding the characteristics of live streaming, we observed … of the live stream, as well as features such as the number of overall order information. An earlier start time of the live stream …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=6996899943079508875&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - JOUR
+AU  - Huang, S
+AU  - Wang, Z
+AU  - Zhang, Z
+AU  - Zhang, H
+AU  - ...
+TI  - Seer: Proactive revenue-aware scheduling for live streaming services in crowdsourced cloud-edge platforms
+JF  - … -IEEE Conference on …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10621424/
+UR  - https://arxiv.org/pdf/2402.14619
+PY  - 2024///
+AB  - … and CCP revenue. Furthermore, we introduce Seer, a proactive revenueaware live streaming scheduling system. Seer successfully integrates request prediction with scheduling …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=8943958069925784846&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Y
+AU  - Zhao, J
+TI  - Predicting sales in live streaming: An interpretable framework
+JF  - Proceedings of the 2024 7th International Conference …
+PB  - dl.acm.org
+DO  - 10.1145/3695652.3695669
+UR  - https://dl.acm.org/doi/abs/10.1145/3695652.3695669
+UR  - https://www.researchgate.net/profile/Jichang-Zhao/publication/384959308_Predicting_sales_in_live_streaming_An_interpretable_framework/links/67612e09e9b25e24af5c7f1c/Predicting-sales-in-live-streaming-An-interpretable-framework.pdf
+PY  - 2024///
+AB  - … Among these, sales volume stands out as the most direct indicator of business revenue and … This study aimed to build a prediction model for sales during live streaming commerce …
+M1  - Query date: 2025-09-09 23:04:29
+ER  - 
+
+TY  - JOUR
+AU  - Lu, S
+AU  - Yao, D
+AU  - Chen, X
+AU  - Grewal, R
+TI  - Do larger audiences generate greater revenues under pay what you want? Evidence from a live streaming platform
+JF  - Marketing Science
+PB  - pubsonline.informs.org
+DO  - 10.1287/mksc.2021.1292
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/mksc.2021.1292
+UR  - https://drive.google.com/file/d/13heH73pD72jMaOrsLqy2UtjEDrgNWfX4/view
+PY  - 2021///
+AB  - … industry, the viability and efficacy of this revenue model remain unclear. In this research, we … revenues in live streaming with PWYW schemes? As tipping revenue in a live streaming …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 222 cites: https://scholar.google.com/scholar?cites=6464393837207534447&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 222
+ER  - 
+
+TY  - JOUR
+AU  - Xiong, X
+AU  - Yang, F
+AU  - Su, L
+TI  - Popularity, face and voice: Predicting and interpreting livestreamers' retail performance using machine learning techniques
+JF  - arXiv preprint arXiv:2310.19200
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2310.19200
+UR  - https://arxiv.org/pdf/2310.19200
+PY  - 2023///
+AB  - … and predict the revenue of a live broadcast. Table 1 provides … can achieved the best prediction of GMV from live data, and … containing information on Chinese live streaming e-commerce, …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 1 cites: https://scholar.google.com/scholar?cites=7719839573857411326&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 1
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Z
+AU  - Zhang, W
+AU  - Liu, X
+AU  - Muller, E
+AU  - ...
+TI  - Success and survival in livestream shopping
+JF  - Available at SSRN …
+PB  - papers.ssrn.com
+UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4028092
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4028092
+PY  - 2022///
+AB  - … Second, we contribute to the literature on firm survival predictions by introducing three novel … greater revenues under pay what you want? evidence from a live streaming platform,” …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=11246254454047202786&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 13
+ER  - 
+
+TY  - PDF
+AU  - Wang, Z
+TI  - Sales impact of live streaming
+PB  - open.library.ubc.ca
+UR  - https://open.library.ubc.ca/media/stream/pdf/24/1.0440982/3
+UR  - https://open.library.ubc.ca/media/stream/pdf/24/1.0440982/3
+PY  - 2024///
+AB  - … of livestreaming videos for a set of representative apparel brands using detailed sales and live-streaming … leads to a 107% increase in sellers’ total revenue. Our research differs from the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=4943555176293058685&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 4
+ER  - 
+
+TY  - JOUR
+AU  - Cong, Z
+AU  - Liu, J
+AU  - Manchanda, P
+TI  - The role of" live" in livestreaming markets: Evidence using orthogonal random forest
+JF  - arXiv preprint arXiv:2107.01629
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2107.01629
+UR  - https://arxiv.org/pdf/2107.01629
+PY  - 2021///
+AB  - … purchase behavior of livestreamed and recorded content. This … The revenue from Lives is split between creators and the … This step is purely a prediction problem and the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=12197530678712853079&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 12
+ER  - 
+
+TY  - JOUR
+AU  - Gu, Z
+AU  - Zhao, X
+AU  - Wu, DJ
+TI  - A model of shoppertainment live streaming
+JF  - Management Science
+PB  - pubsonline.informs.org
+DO  - 10.1287/mnsc.2023.01724
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2023.01724
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4984064
+PY  - 2025///
+AB  - … gross merchandise value (ie, total sales revenue) within four hours and boasts 54.31 million … These efforts are consistent with our prediction that a streamer will benefit from increasing v …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 20 cites: https://scholar.google.com/scholar?cites=9331068425339838553&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 20
+ER  - 
+
+TY  - JOUR
+AU  - Yu-Hsiang, L
+AU  - Li-Chung, J
+TI  - Internet celebrity economy: Exploring the value of viewers' comment features and live streamers' marketing strategies in forecasting revenue
+JF  - NTU Management Review
+PB  - search.proquest.com
+UR  - https://search.proquest.com/openview/99e0b408151637aebbea2305cb42e015/1?pq-origsite=gscholar&cbl=2049105
+PY  - 2022///
+AB  - … revenue forecasting model tailored to the livestream industry, and test streamers' performances in the context of livestreaming revenue … The empirical illustrations support the prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 2 cites: https://scholar.google.com/scholar?cites=16278844246432086398&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 2
+ER  - 
+
+TY  - HTML
+AU  - Jin, R
+AU  - Liu, X
+AU  - Murata, T
+TI  - Predicting potential real-time donations in YouTube live streaming services via continuous-time dynamic graphs
+JF  - Machine Learning
+PB  - Springer
+DO  - 10.1007/s10994-023-06449-z
+UR  - https://link.springer.com/article/10.1007/s10994-023-06449-z
+UR  - https://link.springer.com/article/10.1007/s10994-023-06449-z
+PY  - 2024///
+AB  - … and prediction of real-time virtual donations in live streaming … it has the potential to help live streaming services gain more … donation revenue in live streaming, we check the revenue …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=11070196223757680564&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 4
+ER  - 
+
+TY  - JOUR
+AU  - Shi, A
+AU  - Lim, CY
+AU  - Ang, SL
+TI  - Customer churn analysis for live stream e-commerce platforms by using decision tree method
+JF  - International Conference on Advanced …
+PB  - Springer
+DO  - 10.1007/978-3-031-45124-9_13
+UR  - https://link.springer.com/chapter/10.1007/978-3-031-45124-9_13
+PY  - 2023///
+AB  - … to identify novel business opportunities and revenue streams, and 4) process tens of … prediction is conducted to distinguish churners from non-churners. Although most churn prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=14248388759222697895&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 4
+ER  - 
+
+TY  - JOUR
+AU  - Liu, J
+AU  - Li, SS
+AU  - Gao, P
+TI  - A Study on Livestreaming E‐Commerce Development Scale in China Based on Grey System Theory
+JF  - Mathematical Problems in Engineering
+PB  - Wiley Online Library
+DO  - 10.1155/2022/4227280
+UR  - https://onlinelibrary.wiley.com/doi/abs/10.1155/2022/4227280
+UR  - https://onlinelibrary.wiley.com/doi/pdf/10.1155/2022/4227280
+PY  - 2022///
+AB  - … of shopping that, through live streaming, visually displays … of livestreaming e-commerce, among which revenues from e-… grey prediction model was used to predict the livestreaming e…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=4827547275794549836&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 3
+ER  - 
+
+TY  - JOUR
+AU  - Li, Z
+AU  - Wang, H
+AU  - Zhang, P
+AU  - Hui, P
+AU  - Huang, J
+AU  - Liao, J
+AU  - ...
+TI  - Live-streaming fraud detection: A heterogeneous graph neural network approach
+JF  - Proceedings of the 27th …
+PB  - dl.acm.org
+DO  - 10.1145/3447548.3467065
+UR  - https://dl.acm.org/doi/abs/10.1145/3447548.3467065
+PY  - 2021///
+AB  - … , live-streaming platforms have enjoyed unprecedented growth in the number of users as well as their revenues. … connected layer with a sigmoid function that produces fraud prediction. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 45 cites: https://scholar.google.com/scholar?cites=4014851512073818925&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 45
+ER  - 
+
+TY  - JOUR
+AU  - Deng, J
+AU  - Shen, D
+AU  - Wang, S
+AU  - Wu, X
+AU  - Yang, F
+AU  - Zhou, G
+AU  - ...
+TI  - ContentCTR: Frame-level live streaming click-through rate prediction with multimodal transformer
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2306.14392
+UR  - https://arxiv.org/pdf/2306.14392
+PY  - 2023///
+AB  - … and presenting them to potentially interested users can considerably enhance user engagement, attract more users, and increase revenue for livestreaming platforms. To fully capture …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=6291379996025104927&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 9
+ER  - 
+
+TY  - JOUR
+AU  - Deng, J
+AU  - Wang, S
+AU  - Wang, Y
+AU  - Qi, J
+AU  - Zhao, L
+AU  - Zhou, G
+AU  - ...
+TI  - MMBee: Live Streaming Gift-Sending Recommendations via Multi-Modal Fusion and Behaviour Expansion
+JF  - Proceedings of the 30th …
+PB  - dl.acm.org
+DO  - 10.1145/3637528.3671511
+UR  - https://dl.acm.org/doi/abs/10.1145/3637528.3671511
+UR  - https://dl.acm.org/doi/pdf/10.1145/3637528.3671511
+PY  - 2024///
+AB  - … active users and the revenue generated by the live streaming business reached RMB 9.7 … we propose MMBee: an efficient live streaming gifting prediction method based on real-time …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=4477374259987758056&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 12
+ER  - 
+
+TY  - JOUR
+AU  - Wu, D
+AU  - Cui, L
+AU  - Tang, T
+AU  - Wang, R
+TI  - Adaptive Bandwidth Prediction and Smoothing Glitches in Low‐Latency Live Streaming
+JF  - Security and Communication …
+PB  - Wiley Online Library
+DO  - 10.1155/2022/4992957
+UR  - https://onlinelibrary.wiley.com/doi/abs/10.1155/2022/4992957
+UR  - https://onlinelibrary.wiley.com/doi/pdf/10.1155/2022/4992957
+PY  - 2022///
+AB  - … Today, live streaming platforms, such as Huya and Douyu, attract millions of active clients, … interested in live streaming as client’s engagement will directly increase commercial revenue. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=9705804358355560319&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 3
+ER  - 
+
+TY  - JOUR
+AU  - Chen, J
+AU  - Liu, H
+TI  - Modeling interaction behavior and preference decline for live stream recommendation
+JF  - Decision Support Systems
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S016792362300221X
+PY  - 2024///
+AB  - … live stream with consideration of live interactions, shedding light on the roles of different kinds of live … both watching duration prediction and live stream recommendation. Besides, our …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 14 cites: https://scholar.google.com/scholar?cites=11685458270391679570&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 14
+ER  - 
+
+TY  - JOUR
+AU  - Chen, J
+AU  - Huang, Z
+AU  - Liu, L
+AU  - Chen, S
+TI  - Traditional e-commerce or live e-commerce? Online sales model selection strategies considering streamers' bargaining behaviors
+JF  - Electronic Commerce Research
+PB  - Springer
+DO  - 10.1007/s10660-025-10012-4
+UR  - https://link.springer.com/article/10.1007/s10660-025-10012-4
+PY  - 2025///
+AB  - … However, excessive bargaining power allows the streamer to transfer its significantly increased live streaming cost to the merchant by charging high pit fees, ultimately reducing the …
+M1  - Query date: 2025-09-09 23:04:29
+ER  - 
+
+TY  - JOUR
+AU  - Biswas, M
+AU  - Chakraborty, A
+AU  - Palit, B
+TI  - A Kalman filter based low complexity throughput prediction algorithm for 5G cellular networks
+JF  - IEEE Transactions on …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10342799/
+UR  - https://arxiv.org/pdf/2307.04819
+PY  - 2023///
+AB  - … Live streaming is another revenue-generating application which can benefit significantly from the improved accuracy of throughput prediction. As … We next discuss the live streaming …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=3791159767558948029&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 12
+ER  - 
+
+TY  - JOUR
+AU  - Xiong, Y
+AU  - Wei, N
+AU  - Qiao, K
+AU  - Li, Z
+AU  - Li, Z
+TI  - Exploring consumption intent in live e-commerce barrage: a text feature-based approach using Bert-BiLSTM model
+JF  - IEEE access
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10526257/
+UR  - https://ieeexplore.ieee.org/iel7/6287639/10380310/10526257.pdf
+PY  - 2024///
+AB  - … model for estimating film revenue prior to its theatrical release. … , leading to the subsequent prediction of box office earnings. … Using Python programs, we collected live stream barrage …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 14 cites: https://scholar.google.com/scholar?cites=14187730038137077347&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 14
+ER  - 
+
+TY  - JOUR
+AU  - Qian, K
+AU  - Xie, Y
+TI  - The power of star creators: Evidence from the live streaming industry
+JF  - Available at SSRN 4123516
+PB  - papers.ssrn.com
+UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4123516
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4123516
+PY  - 2022///
+AB  - … predictions, we conduct a quasi-experimental study by leveraging star streamer exit events on Twitch.tv, the world’s largest live streaming … their streaming from advertising revenue …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=2753935751933707048&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 9
+ER  - 
+
+TY  - JOUR
+AU  - Almuqren, L
+AU  - Alruwais, N
+AU  - Alhashmi, AA
+AU  - ...
+TI  - WSN-assisted consumer purchasing power prediction via barracuda swarm optimization-driven deep learning for E-commerce systems
+JF  - IEEE Transactions …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10477271/
+PY  - 2024///
+AB  - … undergoing a transformation centered on short videos and live streams, giving rise to interest-based e-commerce as a burgeoning trend in the industry. Varied content stimulates the fast …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=14083979042746307107&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 12
+ER  - 
+
+TY  - JOUR
+AU  - Hou, F
+AU  - Li, B
+AU  - Guan, Z
+AU  - Chong, AYL
+AU  - Phang, CW
+TI  - The role of para-social relationship in live streaming virtual gift purchase: a two-stage SEM-neural network analysis
+JF  - Internet Research
+PB  - emerald.com
+DO  - 10.1108/intr-09-2022-0709
+UR  - https://www.emerald.com/insight/content/doi/10.1108/intr-09-2022-0709/full/html
+PY  - 2024///
+AB  - … In fact, the vast majority of live streaming revenue is tied to streamers, who receive virtual gifts … Revenue is split between the platform and the streamer. In recent years, virtual gift …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 11 cites: https://scholar.google.com/scholar?cites=15983867004392652034&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 11
+ER  - 
+
+TY  - HTML
+AU  - Zhang, Q
+AU  - Wang, Y
+AU  - Ariffin, SK
+TI  - Consumers purchase intention in live-streaming e-commerce: A consumption value perspective and the role of streamer popularity
+JF  - Plos one
+PB  - journals.plos.org
+UR  - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0296339
+UR  - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0296339
+PY  - 2024///
+AB  - … With all these advantages that come with live streaming e-… [12], the total sales revenue of the Chinese live-streaming e-… is 0.692, implying the high prediction power of the research model…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 37 cites: https://scholar.google.com/scholar?cites=1865094068485433846&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 37
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Q
+AU  - Liao, X
+AU  - Liu, Q
+AU  - Xu, J
+AU  - Zheng, B
+TI  - Leaving no one behind: A multi-scenario multi-task meta learning approach for advertiser modeling
+JF  - … on Web Search and Data Mining
+PB  - dl.acm.org
+DO  - 10.1145/3488560.3498479
+UR  - https://dl.acm.org/doi/abs/10.1145/3488560.3498479
+UR  - https://arxiv.org/pdf/2201.06814
+PY  - 2022///
+AB  - … such as click-through rate predictions, much less attention has … many kinds of tasks (eg predictions of advertisers’ expenditure, … like live streaming ads (eg Taobao Live). A thorough …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 67 cites: https://scholar.google.com/scholar?cites=11664439538580431145&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 67
+ER  - 
+
+TY  - JOUR
+AU  - Loh, F
+AU  - Pimpinella, A
+AU  - Geißler, S
+AU  - ...
+TI  - Uplink-based live session model for stalling prediction in video streaming
+JF  - NOMS 2023-2023 IEEE …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10154413/
+PY  - 2023///
+AB  - … when streaming videos at the end user side and avoid user churn, a major cause of revenue … users and traffic dynamics characterizing video streaming, network operators generally take …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=15044131917335364220&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 7
+ER  - 
+
+TY  - HTML
+AU  - Lima, I Rito
+AU  - Filipe, V
+AU  - Marinho, C
+AU  - Ulisses, A
+AU  - ...
+TI  - ARTICONF decentralized social media platform for democratic crowd journalism
+JF  - Social Network Analysis …
+PB  - Springer
+DO  - 10.1007/s13278-023-01110-y
+UR  - https://link.springer.com/article/10.1007/s13278-023-01110-y
+UR  - https://link.springer.com/article/10.1007/s13278-023-01110-y
+PY  - 2023///
+AB  - … Besides live streaming, MOGPlay offers a marketplace for audiovisual content trading … , and introduces intelligent business revenue predictions with the help of the SMART tool. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=7748829944955012071&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 5
+ER  - 
+
+TY  - JOUR
+AU  - Lyu, W
+AU  - Qi, Y
+AU  - Liu, J
+TI  - Proliferation in live streaming commerce, and key opinion leader selection
+JF  - Electronic Commerce Research
+PB  - Springer
+DO  - 10.1007/s10660-022-09605-0
+UR  - https://link.springer.com/article/10.1007/s10660-022-09605-0
+UR  - https://dspace.mit.edu/bitstream/handle/1721.1/155767/10660_2022_9605_ReferencePDF.pdf?sequence=1&isAllowed=y
+PY  - 2024///
+AB  - … streaming commerce affect sales stays under-explored. In … affect live stream sales by increasing consumers’ live streaming … about selecting the right KOL in live streaming commerce. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 50 cites: https://scholar.google.com/scholar?cites=4200931161524988159&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 50
+ER  - 
+
+TY  - HTML
+AU  - Zhang, W
+TI  - Understanding gift-giving in game live streaming on Douyu: An evaluation of PSR/social presence
+JF  - Frontiers in Psychology
+PB  - frontiersin.org
+DO  - 10.3389/fpsyg.2022.953484
+UR  - https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.953484/full
+UR  - https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.953484/full
+PY  - 2022///
+AB  - … The first is the traditional business revenue model, which … rate of the remaining prediction options accounted for nearly 50 … For the PSR prediction option with the highest response rate, “…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 15 cites: https://scholar.google.com/scholar?cites=4585303462983926966&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 15
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Y
+AU  - Liu, Y
+AU  - Xiong, H
+AU  - Liu, Y
+AU  - Yu, F
+AU  - ...
+TI  - Cross-domain disentangled learning for e-commerce live streaming recommendation
+JF  - 2023 IEEE 39th …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10184579/
+PY  - 2023///
+AB  - … live streaming, a new form of entertainment that has occupied most of our fragmented time. Representative live streaming … , we perpetuate the paradigm of the CTR prediction task. One …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 19 cites: https://scholar.google.com/scholar?cites=17044473071841347034&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 19
+ER  - 
+
+TY  - HTML
+AU  - Leeuwis, N
+AU  - Pistone, D
+AU  - Flick, N
+AU  - ...
+TI  - A sound prediction: EEG-based neural synchrony predicts online music streams
+JF  - Frontiers in …
+PB  - frontiersin.org
+DO  - 10.3389/fpsyg.2021.672980
+UR  - https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.672980/full
+UR  - https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.672980/full
+PY  - 2021///
+AB  - … population-level prediction; box-office revenue predictions improved significantly … revenue prediction. More interestingly, when we turn to the neural indicators underlying the prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 35 cites: https://scholar.google.com/scholar?cites=10617961131526787985&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 35
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Z
+AU  - Cui, Y
+AU  - Hu, X
+AU  - Wang, X
+AU  - Ooi, WT
+AU  - ...
+TI  - Multilive: Adaptive bitrate control for low-delay multi-party interactive live streaming
+JF  - … /ACM Transactions on …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9632343/
+UR  - https://par.nsf.gov/servlets/purl/10391250
+PY  - 2021///
+AB  - … . In this way, we may reduce the throughput prediction errors and make target bitrate more accurate. In Eq. (3), given the buffer and throughput when the receiver starts to receive the w-…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 48 cites: https://scholar.google.com/scholar?cites=13522329412172208266&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 48
+ER  - 
+
+TY  - JOUR
+AU  - Aw, ECX
+AU  - Thomas, S
+AU  - Patel, R
+AU  - Bhatt, V
+AU  - Pandey, S
+AU  - ...
+TI  - Virtual gift donation on social live streaming platforms: insights from SEM-IPMA-ANN-NCA methods
+JF  - Electronic Commerce …
+PB  - Springer
+DO  - 10.1007/s10660-025-10009-z
+UR  - https://link.springer.com/article/10.1007/s10660-025-10009-z
+PY  - 2025///
+AB  - … for online content creators relying on ad revenue and brand associations. For instance, … during live-streaming (Facebook Live). Since virtual gifting affects the revenue of live-streaming …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 1 cites: https://scholar.google.com/scholar?cites=5202446397466516610&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 1
+ER  - 
+
+TY  - JOUR
+AU  - Ma, X
+AU  - Li, Q
+AU  - Zou, L
+AU  - Peng, J
+AU  - Zhou, J
+AU  - Chai, J
+AU  - ...
+TI  - QAVA: QoE-aware adaptive video bitrate aggregation for HTTP live streaming based on smart edge computing
+JF  - IEEE Transactions …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9771058/
+UR  - https://ieeexplore.ieee.org/iel7/11/9875129/09771058.pdf
+PY  - 2022///
+AB  - … For throughput prediction, we use 1D-CNN to capture time-series features; for video quality, we use ELU [45] as the activation function of FC to enhance the model’s sensitivity to video …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 56 cites: https://scholar.google.com/scholar?cites=14101662399757728738&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 56
+ER  - 
+
+TY  - JOUR
+AU  - Wang, B
+AU  - Xu, M
+AU  - Ren, F
+AU  - Zhou, C
+AU  - ...
+TI  - Cratus: A lightweight and robust approach for mobile live streaming
+JF  - IEEE Transactions on …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9312489/
+PY  - 2021///
+AB  - … video application has more user engagement and larger revenue potential, thus it is valued by … Wolisz, “QoE-based low-delay live streaming using throughput predictions,” ACM Trans. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 11 cites: https://scholar.google.com/scholar?cites=5819208685106213246&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 11
+ER  - 
+
+TY  - PDF
+AU  - Mohammed, AS
+AU  - Patil, S
+TI  - Machine Learning-Driven Insights into Revenue Opportunities: Data Enrichment and Validation Techniques
+JF  - ESP Journal of Engineering & …
+PB  - researchgate.net
+UR  - https://www.researchgate.net/profile/Abdul-Sajid-Mohammed/publication/387098399_Machine_Learning-Driven_Insights_into_Revenue_Opportunities_Data_Enrichment_and_Validation_Techniques/links/676076a4e9b25e24af5654da/Machine-Learning-Driven-Insights-into-Revenue-Opportunities-Data-Enrichment-and-Validation-Techniques.pdf
+UR  - https://www.researchgate.net/profile/Abdul-Sajid-Mohammed/publication/387098399_Machine_Learning-Driven_Insights_into_Revenue_Opportunities_Data_Enrichment_and_Validation_Techniques/links/676076a4e9b25e24af5654da/Machine-Learning-Driven-Insights-into-Revenue-Opportunities-Data-Enrichment-and-Validation-Techniques.pdf
+PY  - 2022///
+AB  - … Incorporating ML techniques into revenue prediction frameworks allows businesses to leverage sophisticated algorithms, such as ensemble learning, gradient boosting, and neural …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=15139837605197502874&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 3
+ER  - 
+
+TY  - JOUR
+AU  - Huang, Y
+AU  - Morozov, I
+TI  - The promotional effects of live streams by Twitch influencers
+JF  - Marketing Science
+PB  - pubsonline.informs.org
+DO  - 10.1287/mksc.2022.0400
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/mksc.2022.0400
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4582182
+PY  - 2025///
+AB  - … Contrary to this prediction, we find that game-date fixed effects explain only 10%–12% … This figure shows the expected dollar revenues per hour of sponsoring a live stream across 519 …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 19 cites: https://scholar.google.com/scholar?cites=291291401479157317&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 19
+ER  - 
+
+TY  - PDF
+AU  - Murthy, KKK
+AU  - Jain, S
+AU  - Goel, O
+TI  - The impact of cloud-based live streaming technologies on mobile applications: Development and future trends
+JF  - Innovative Research Thoughts
+PB  - academia.edu
+UR  - https://www.academia.edu/download/118819311/res_paper_2_.pdf
+UR  - https://www.academia.edu/download/118819311/res_paper_2_.pdf
+PY  - 2022///
+AB  - … effects of cloud-based live streaming on mobile application … Cloud-based live streaming technologies enable mobile … Cloudbased streaming opens up new revenue streams through …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=14135127903181909561&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 7
+ER  - 
+
+TY  - JOUR
+AU  - Laakkonen, J
+AU  - Ziegler, F
+TI  - Method and data processing system for making predictions during a live event stream
+JF  - US Patent 12,015,806
+PB  - Google Patents
+UR  - https://patents.google.com/patent/US12015806B2/en
+UR  - https://patentimages.storage.googleapis.com/8b/38/86/7966e2c7cc3231/US12015806.pdf
+PY  - 2024///
+AB  - … platform owners are not able to reach and engage more people, which limits the revenues … means to make predictions on what is going to happen during the live stream. If the provided …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=3428489460852448993&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - JOUR
+AU  - Liu, J
+AU  - Gao, X
+AU  - Li, YS
+AU  - Li, X
+AU  - Lu, H
+AU  - Wang, B
+TI  - Supervised Learning-enhanced Multi-Group Actor Critic for Live Stream Allocation in Feed
+JF  - … Discovery and Data Mining V. 2
+PB  - dl.acm.org
+DO  - 10.1145/3711896.3737264
+UR  - https://dl.acm.org/doi/abs/10.1145/3711896.3737264
+UR  - https://arxiv.org/pdf/2412.10381
+PY  - 2025///
+AB  - … and critic networks to reduce prediction variance and improve model stability. We also propose a novel reward function to prevent overly greedy live stream allocation. Empirically, we …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 1 cites: https://scholar.google.com/scholar?cites=9835798343933316890&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 1
+ER  - 
+
+TY  - JOUR
+AU  - Ying, Z
+AU  - Ghadiyaram, D
+AU  - Bovik, A
+TI  - Telepresence video quality assessment
+JF  - European Conference on Computer …
+PB  - Springer
+DO  - 10.1007/978-3-031-19836-6_19
+UR  - https://link.springer.com/chapter/10.1007/978-3-031-19836-6_19
+UR  - https://arxiv.org/pdf/2207.09956
+PY  - 2022///
+AB  - … in their prediction capabilities on multi-modal, live streaming … video quality prediction framework for live streaming, using a … to compute visual and audio quality predictions. Our all-in-…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=3098505413823169871&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 9
+ER  - 
+
+TY  - HTML
+AU  - Martinez-Caro, JM
+AU  - Cano, MD
+TI  - On the identification and prediction of stalling events to improve qoe in video streaming
+JF  - Electronics
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2079-9292/10/6/753
+UR  - https://www.mdpi.com/2079-9292/10/6/753
+PY  - 2021///
+AB  - … Video streaming services have become very popular. In 2020, the revenue of video streaming platforms amounted to US$25,894 million, and the number of users is expected to amount …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=9068165151496629573&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 13
+ER  - 
+
+TY  - JOUR
+AU  - Lim, XJ
+AU  - Luo, X
+AU  - Cheah, JH
+AU  - Tan, KL
+AU  - ...
+TI  - Unveiling impulse buying patterns in travel live-streaming through the lens of social cognitive theory
+JF  - Journal of Vacation …
+PB  - journals.sagepub.com
+DO  - 10.1177/13567667241258280
+UR  - https://journals.sagepub.com/doi/abs/10.1177/13567667241258280
+UR  - https://www.researchgate.net/profile/Kim-Tan-11/publication/381206270_Unveiling_impulse_buying_patterns_in_travel_live-streaming_through_the_lens_of_social_cognitive_theory/links/6661c06cb769e769191aeeac/Unveiling-impulse-buying-patterns-in-travel-live-streaming-through-the-lens-of-social-cognitive-theory.pdf
+PY  - 2024///
+AB  - … , which eventually enables streamers to expand revenue streams. The popularity of TLS in China is … a harmonious equilibrium between offering explanations and making predictions). …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 8 cites: https://scholar.google.com/scholar?cites=4440072295814136585&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 8
+ER  - 
+
+TY  - JOUR
+AU  - Jang, WW
+AU  - Byon, KK
+AU  - III, TA Baker
+AU  - Tsuji, Y
+TI  - Mediating effect of esports content live streaming in the relationship between esports recreational gameplay and esports event broadcast
+JF  - Sport, Business and …
+PB  - emerald.com
+DO  - 10.1108/SBM-10-2019-0087
+UR  - https://www.emerald.com/insight/content/doi/10.1108/SBM-10-2019-0087/full/html
+UR  - https://www.researchgate.net/profile/Wooyoung-Jang-2/publication/343774761_Mediating_effect_of_esports_content_live_streaming_in_the_relationship_between_esports_recreational_gameplay_and_esports_event_broadcast/links/605ddb5e92851cd8ce6bf31a/Mediating-effect-of-esports-content-live-streaming-in-the-relationship-between-esports-recreational-gameplay-and-esports-event-broadcast.pdf
+PY  - 2021///
+AB  - … prediction of esports media consumption might be biased without considering esports content live streaming … Notably, media rights are the fastest-growing revenue stream in esports. In …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 82 cites: https://scholar.google.com/scholar?cites=5190498875483656955&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 82
+ER  - 
+
+TY  - HTML
+AU  - Utke, M
+AU  - Zadtootaghaj, S
+AU  - Schmidt, S
+AU  - Bosse, S
+AU  - ...
+TI  - NDNetGaming-development of a no-reference deep CNN for gaming video quality prediction
+JF  - Multimedia tools and …
+PB  - Springer
+DO  - 10.1007/s11042-020-09144-6
+UR  - https://link.springer.com/article/10.1007/s11042-020-09144-6
+UR  - https://link.springer.com/article/10.1007/s11042-020-09144-6
+PY  - 2022///
+AB  - … to increase their revenue. Besides cloud gaming, passive video streaming of gameplays … and YouTube Gaming are the two most popular services for passive video game streaming. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 55 cites: https://scholar.google.com/scholar?cites=11395631410485059238&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 55
+ER  - 
+
+TY  - JOUR
+AU  - Huang, Q
+AU  - Xiao, S
+AU  - Zhuang, CC
+TI  - The heterogeneous impact of COVID-19 in a two-sided market: evidence from a live-streaming platform
+JF  - Applied Economics
+PB  - Taylor &Francis
+DO  - 10.1080/00036846.2022.2048787
+UR  - https://www.tandfonline.com/doi/abs/10.1080/00036846.2022.2048787
+UR  - https://www.researchgate.net/profile/Castiel-Chen-Zhuang/publication/360147209_The_heterogeneous_impact_of_COVID-19_in_a_two-sided_market_evidence_from_a_live-streaming_platform/links/6316e480acd814437f090ad6/The-heterogeneous-impact-of-COVID-19-in-a-two-sided-market-evidence-from-a-live-streaming-platform.pdf
+PY  - 2022///
+AB  - … low-paying anchors, consistent with our theoretical prediction. In addition to the prices adjusted by … are rewarded by virtual gifting from fans and revenue from sales. If we can regard less …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=7881578382524584422&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 5
+ER  - 
+
+TY  - JOUR
+AU  - Wang, H
+AU  - Li, G
+AU  - Xie, X
+AU  - Wu, S
+TI  - An empirical analysis of the impacts of live chat social interactions in live streaming commerce: A topic modeling approach
+JF  - Electronic Commerce Research and …
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S1567422324000425
+PY  - 2024///
+AB  - … The live chat service serves as a key indicator of viewer engagement in LSC shows, … a rich live streaming dataset and identify two categories of social interactions behind live chat: …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 16 cites: https://scholar.google.com/scholar?cites=5988004132707823852&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 16
+ER  - 
+
+TY  - JOUR
+AU  - Shou, M
+AU  - Yu, J
+AU  - Dai, R
+TI  - Identify the effect of government regulations on the live streaming e-commerce
+JF  - Industrial Management &Data Systems
+PB  - emerald.com
+DO  - 10.1108/imds-10-2022-0655
+UR  - https://www.emerald.com/insight/content/doi/10.1108/imds-10-2022-0655/full/html
+UR  - https://www.researchgate.net/profile/Minghuan-Shou/publication/373948386_Identify_the_effect_of_government_regulations_on_the_live_streaming_e-commerce/links/65055bcaa69a4e6318100186/Identify-the-effect-of-government-regulations-on-the-live-streaming-e-commerce.pdf
+PY  - 2023///
+AB  - … The popularity of the live streaming industry brings large revenue. It has changed the … link to trust, the estimate is opposite to the prediction, suggesting the rejection of H3 (β = 0.408, p <…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 25 cites: https://scholar.google.com/scholar?cites=4533878659087121241&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 25
+ER  - 
+
+TY  - JOUR
+AU  - Liu, X
+TI  - The market changes and causes of game live streaming industry from 2019 to 2020 by case study of HUYA
+JF  - 2022 International Conference on Economics, Smart …
+PB  - atlantis-press.com
+UR  - https://www.atlantis-press.com/proceedings/esfct-22/125980457
+UR  - https://www.atlantis-press.com/article/125980457.pdf
+PY  - 2022///
+AB  - … In addition to live streaming revenue, HUYA’s revenue from advertising and other businesses was 176 million yuan, up 44.6% from the same period in 2019, mainly due to the increase …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=17208902997496638639&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 3
+ER  - 
+
+TY  - JOUR
+AU  - Li, J
+AU  - Li, Z
+AU  - Lu, R
+AU  - Xiao, K
+AU  - Li, S
+AU  - Chen, J
+AU  - Yang, J
+AU  - ...
+TI  - Livenet: a low-latency video transport network for large-scale live streaming
+JF  - Proceedings of the …
+PB  - dl.acm.org
+DO  - 10.1145/3544216.3544236
+UR  - https://dl.acm.org/doi/abs/10.1145/3544216.3544236
+UR  - https://dl.acm.org/doi/pdf/10.1145/3544216.3544236
+PY  - 2022///
+AB  - … live streaming service for e-commence, Taobao Live imposes strict latency and stability requirements as these could impact revenue… , as well as using prediction-based prefetching for …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 62 cites: https://scholar.google.com/scholar?cites=2290520711395747283&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 62
+ER  - 
+
+TY  - CITATION
+AU  - Funk, J
+TI  - Algorithms and producers–an evidence-based approach to target audience definition and revenue prediction for feature film producers
+PB  - Filmuniversität Babelsberg Konrad …
+PY  - 2021///
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=13135208924955954557&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 3
+ER  - 
+
+TY  - HTML
+AU  - Chen, Y
+AU  - Huang, X
+AU  - Zhao, S
+TI  - The moderating effect of appearance on the impact of performance rankings in the live streaming market
+JF  - Frontiers in psychology
+PB  - frontiersin.org
+DO  - 10.3389/fpsyg.2022.1011787
+UR  - https://www.frontiersin.org/articles/10.3389/fpsyg.2022.1011787/full
+UR  - https://www.frontiersin.org/articles/10.3389/fpsyg.2022.1011787/full
+PY  - 2022///
+AB  - … To test our predictions, we collected data for 42,166 live streams by 293 broadcasters on YY … Because gifting is one of the main factors determining the revenue of both broadcasters and …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=5958249663822461741&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 5
+ER  - 
+
+TY  - HTML
+AU  - Loh, F
+AU  - Poignée, F
+AU  - Wamser, F
+AU  - Leidinger, F
+AU  - Hoßfeld, T
+TI  - Uplink vs. downlink: Machine learning-based quality prediction for http adaptive video streaming
+JF  - Sensors
+PB  - mdpi.com
+UR  - https://www.mdpi.com/1424-8220/21/12/4172
+UR  - https://www.mdpi.com/1424-8220/21/12/4172
+PY  - 2021///
+AB  - … operators try to make predictions and assessments about the streaming quality for an end user… QoE for all end users, and ultimately the streaming provider’s revenue from long-term user …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 31 cites: https://scholar.google.com/scholar?cites=5281682695290977483&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 31
+ER  - 
+
+TY  - JOUR
+AU  - Arık, K
+TI  - Machine learning models on moba gaming: league of legends winner prediction
+JF  - Acta Infologica
+PB  - dergipark.org.tr
+UR  - https://dergipark.org.tr/en/pub/acin/article/1180583
+UR  - https://dergipark.org.tr/en/download/article-file/2672924
+PY  - 2023///
+AB  - … , music streaming, video games, and live events. Gaming has gained momentum in revenue … The results show that winner prediction is possible in League of Legends, also, LightGBM (…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 6 cites: https://scholar.google.com/scholar?cites=18218941171578580092&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 6
+ER  - 
+
+TY  - BOOK
+AU  - Cohen, MC
+AU  - Gras, PE
+AU  - Pentecoste, A
+AU  - Zhang, R
+TI  - Demand prediction in retail: A practical guide to leverage data and predictive analytics
+PB  - Springer
+DO  - 10.1007/978-3-030-85855-1
+UR  - https://link.springer.com/book/10.1007/978-3-030-85855-1?trk=public_post_comment-text
+PY  - 2022///
+AB  - From data collection to evaluation and visualization of prediction results, this book provides a comprehensive overview of the process of predicting demand for retailers. Each step is …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 24 cites: https://scholar.google.com/scholar?cites=15298133881999774141&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 24
+ER  - 
+
+TY  - HTML
+AU  - Jiao, Y
+AU  - Sarigöllü, E
+AU  - Lou, L
+AU  - Huang, B
+TI  - How streamers foster consumer stickiness in live streaming sales
+JF  - Journal of Theoretical and Applied …
+PB  - mdpi.com
+UR  - https://www.mdpi.com/0718-1876/18/3/61
+UR  - https://www.mdpi.com/0718-1876/18/3/61
+PY  - 2023///
+AB  - … the consumer’s network traffic, raise sales revenue and enhance brand reputation [35]. … [66], we selected Stone–Geisser’s Q 2 value to examine the prediction validity of the structural …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 22 cites: https://scholar.google.com/scholar?cites=1527517787589757166&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 22
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, W
+AU  - Liu, C
+AU  - Ming, L
+AU  - ...
+TI  - The sales impacts of traffic acquisition promotion in live-streaming commerce
+JF  - Production and …
+PB  - journals.sagepub.com
+DO  - 10.1177/10591478231224938
+UR  - https://journals.sagepub.com/doi/abs/10.1177/10591478231224938
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4083469
+PY  - 2024///
+AB  - … Our data confirm both predictions: The backfiring effect significantly shrinks as the time from the last lucky draw promotion lengthens (see E-Companion EC.1.3), and streamers who use …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 50 cites: https://scholar.google.com/scholar?cites=15901237117454354269&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 50
+ER  - 
+
+TY  - JOUR
+AU  - Cao, C
+AU  - Chu, C
+AU  - Ding, X
+AU  - Shi, Y
+TI  - Leave or stay? Factors influencing consumers' purchase intention during the transformation of a content anchor to a live stream anchor
+JF  - Asia Pacific Journal of Marketing and …
+PB  - emerald.com
+DO  - 10.1108/apjml-08-2023-0740
+UR  - https://www.emerald.com/insight/content/doi/10.1108/apjml-08-2023-0740/full/html
+PY  - 2024///
+AB  - … As live streaming becomes a widely used online sales mode, … to switch to e-commerce live streaming. The purpose of this … -of-sample predictions and in-sample predictions and was …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 6 cites: https://scholar.google.com/scholar?cites=12533340521139538748&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 6
+ER  - 
+
+TY  - HTML
+AU  - Shine, T
+AU  - Thomason, J
+AU  - Khan, I
+AU  - Maher, M
+AU  - ...
+TI  - Blockchain in healthcare: 2023 predictions from around the globe
+JF  - … in Healthcare Today
+PB  - pmc.ncbi.nlm.nih.gov
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC9927594/
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC9927594/
+PY  - 2023///
+AB  - … and outcomes, while generating new revenue streams for an array of healthcare stakeholders. … Here are predictions by members of the BHTY editorial board members on how we might …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=8560818482544726325&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 12
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Q
+AU  - Lee, YC
+TI  - The effect of live streaming commerce quality on customers' purchase intention: extending the elaboration likelihood model with herd behaviour
+JF  - Behaviour &Information Technology
+PB  - Taylor &Francis
+DO  - 10.1080/0144929X.2023.2196355
+UR  - https://www.tandfonline.com/doi/abs/10.1080/0144929X.2023.2196355
+PY  - 2024///
+AB  - … In 2022, the total revenue of China’s e-commerce live streaming sector is projected to reach … ) is appropriate for theory building and prediction in the exploratory stage. We proposed an …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 39 cites: https://scholar.google.com/scholar?cites=17911290261533585917&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 39
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, RX
+AU  - Yang, C
+AU  - Wang, X
+AU  - Huang, T
+AU  - Wu, C
+AU  - ...
+TI  - Aggcast: Practical cost-effective scheduling for large-scale cloud-edge crowdsourced live streaming
+JF  - Proceedings of the 30th …
+PB  - dl.acm.org
+DO  - 10.1145/3503161.3547807
+UR  - https://dl.acm.org/doi/abs/10.1145/3503161.3547807
+PY  - 2022///
+AB  - … Since HMM is an efficient state-based model and designed to make prediction by capturing the hidden state transition, it is quite suitable to characterize the channel popularity in our …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 20 cites: https://scholar.google.com/scholar?cites=17061867004294653769&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 20
+ER  - 
+
+TY  - JOUR
+AU  - Zheng, Y
+TI  - How Does Live Stream Promote Current Economic Development in China?
+JF  - 2022 7th International Conference on Financial …
+PB  - atlantis-press.com
+UR  - https://www.atlantis-press.com/proceedings/icfied-22/125971703
+UR  - https://www.atlantis-press.com/article/125971703.pdf
+PY  - 2022///
+AB  - … gratification is a prediction of shopping intention. In the … the average revenue of each quarter live streaming service of Huya … Figure 2 Average revenue of each quarter of live streaming …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 2 cites: https://scholar.google.com/scholar?cites=14939671425861211477&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 2
+ER  - 
+
+TY  - JOUR
+AU  - Ma, X
+AU  - Wang, Z
+AU  - Liu, H
+TI  - Do long-life customers pay more in pay-what-you-want pricing? Evidence from live streaming
+JF  - Journal of Business Research
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0148296322000431
+UR  - https://drive.google.com/file/d/136qzyCnb67j8t9zafIm9PxhJMs_7u03E/view
+PY  - 2022///
+AB  - … live streaming. Prior research has examined factors driving viewers’ gifting decisions in a live streaming … 165 days since their registration on a live streaming platform, we find a declining …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 41 cites: https://scholar.google.com/scholar?cites=18108574464835489806&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 41
+ER  - 
+
+TY  - HTML
+AU  - Inam, S
+AU  - Mahmood, A
+AU  - Khatoon, S
+AU  - Alshamari, M
+AU  - ...
+TI  - Multisource data integration and comparative analysis of machine learning models for on-street parking prediction
+JF  - Sustainability
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2071-1050/14/12/7317
+UR  - https://www.mdpi.com/2071-1050/14/12/7317
+PY  - 2022///
+AB  - … increase of $50 million through parking fee revenues using smart parking technology. The main … The live streaming was performed for 30 min with a constant rate of 0.1–0.3 events per …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=5451321798184539608&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 17
+ER  - 
+
+TY  - JOUR
+AU  - Wei, K
+AU  - Xi, W
+TI  - CEO vs. celebrity: the effect of streamer types on consumer engagement in brands' self-built live-streaming
+JF  - Journal of Research in Interactive Marketing
+PB  - emerald.com
+DO  - 10.1108/JRIM-02-2023-0045
+UR  - https://www.emerald.com/insight/content/doi/10.1108/JRIM-02-2023-0045/full/html
+PY  - 2024///
+AB  - … Study 1 provides support for our basic prediction that both CEOs and celebrities could motivate consumer engagement. More importantly, Study 1 indicates the mediating role of trust. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 19 cites: https://scholar.google.com/scholar?cites=2259939260090498545&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 19
+ER  - 
+
+TY  - JOUR
+AU  - Ding, MQ
+AU  - Goldfarb, A
+TI  - The economics of artificial intelligence: A marketing perspective
+JF  - Artificial Intelligence in Marketing
+PB  - emerald.com
+DO  - 10.1108/s1548-643520230000020002
+UR  - https://www.emerald.com/insight/content/doi/10.1108/s1548-643520230000020002/full/html
+PY  - 2023///
+AB  - … : AI as prediction, the role of prediction in decision-making, the complements to prediction, and five … : Click-through-rate and revenue Training: created by user-based sampling approach …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 18 cites: https://scholar.google.com/scholar?cites=6451021777284588409&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 18
+ER  - 
+
+TY  - JOUR
+AU  - Guo, X
+AU  - Quan, Y
+AU  - Zhao, H
+AU  - Yao, Q
+AU  - Li, Y
+AU  - Tu, W
+TI  - Tabgnn: Multiplex graph neural network for tabular data prediction
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2108.09127
+UR  - https://arxiv.org/pdf/2108.09127
+PY  - 2021///
+AB  - … a live streaming data, where user_id and host_id are used to construct the multiplex graphs, and we can see that the importance of these two relations are similar for the final prediction. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 34 cites: https://scholar.google.com/scholar?cites=7911474848612764832&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 34
+ER  - 
+
+TY  - JOUR
+AU  - Guo, Y
+AU  - Zhang, Y
+AU  - Goh, KY
+AU  - ...
+TI  - Can social technologies drive purchases in e-commerce live streaming? An empirical study of broadcasters' cognitive and affective social call-to-actions
+JF  - Production and …
+PB  - journals.sagepub.com
+DO  - 10.1177/10591478241276131
+UR  - https://journals.sagepub.com/doi/abs/10.1177/10591478241276131
+UR  - https://journals.sagepub.com/doi/pdf/10.1177/10591478241276131
+PY  - 2024///
+AB  - … As an<?show [AQ ID=GQ1 POS=-10pc]?> emerging social technology, live streaming has … Despite growing operations management (OM) in e-commerce live streaming (ELS), the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=17018020094830006742&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 13
+ER  - 
+
+TY  - JOUR
+AU  - Jang, W
+AU  - Choi, W
+AU  - Kim, MJ
+AU  - Song, H
+AU  - ...
+TI  - What makes esports consumers watch streamers' esports live-streaming contents? Extending the theory of planned behavior
+JF  - International Journal of …
+PB  - emerald.com
+DO  - 10.1108/IJSMS-07-2023-0132
+UR  - https://www.emerald.com/insight/content/doi/10.1108/IJSMS-07-2023-0132/full/html
+UR  - https://www.researchgate.net/profile/Wooyoung-Jang-2/publication/377808056_What_makes_esports_consumers_watch_streamers'_esports_live-streaming_contents_Extending_the_theory_of_planned_behavior/links/65dcde24e7670d36abe282da/What-makes-esports-consumers-watch-streamers-esports-live-streaming-contents-Extending-the-theory-of-planned-behavior.pdf
+PY  - 2024///
+AB  - Purpose This study aimed to understand better what makes esports fans engage with streamers' live-streaming of esports gameplay. This study used the Theory of Planned Behavior (…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=1654366750023768335&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 9
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, R
+AU  - Yang, C
+AU  - Wang, X
+AU  - Huang, T
+AU  - ...
+TI  - Practical cloud-edge scheduling for large-scale crowdsourced live streaming
+JF  - … on Parallel and …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10104139/
+PY  - 2023///
+AB  - … To better accommodate the complex prediction scenario, we … Therefore, instead of making prediction without … reduce the difficulty of HMM-based prediction model. To this end, we finally …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=9828604717627332625&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 7
+ER  - 
+
+TY  - JOUR
+AU  - Ma, J
+TI  - Unveiling Success Drivers in Gaming: A Machine Learning Study Across Steam, Twitch, and Metacritic
+JF  - International Journal of Computer Games Technology
+PB  - Wiley Online Library
+DO  - 10.1155/ijcg/5776632
+UR  - https://onlinelibrary.wiley.com/doi/abs/10.1155/ijcg/5776632
+UR  - https://onlinelibrary.wiley.com/doi/pdf/10.1155/ijcg/5776632
+PY  - 2025///
+AB  - … In parallel, the rise of live streaming led to the launch of … Further, Du explored the prediction of game discounts on the … with revenue underscores the essential role of live-streaming …
+M1  - Query date: 2025-09-09 23:04:29
+ER  - 
+
+TY  - JOUR
+AU  - Lee, D
+AU  - Wan, C
+TI  - The Impact of Mukbang Live Streaming Commerce on Consumers' Overconsumption Behavior
+JF  - Journal of Interactive Marketing
+PB  - journals.sagepub.com
+DO  - 10.1177/10949968231156104
+UR  - https://journals.sagepub.com/doi/abs/10.1177/10949968231156104
+UR  - https://irep.ntu.ac.uk/id/eprint/48713/1/1749405_Wan.pdf
+PY  - 2023///
+AB  - … live streaming sales sessions. Under COVID-19 lockdowns, global e-commerce grew an estimated 27.6% in 2020, for total revenues … indicators yielded a higher prediction error in terms …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 73 cites: https://scholar.google.com/scholar?cites=4572290771625948338&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 73
+ER  - 
+
+TY  - JOUR
+AU  - Lin, SC
+AU  - Lee, YY
+TI  - Explaining the gift-giving intentions of live-streaming audiences through social presence: the perspective of interactive marketing
+JF  - Journal of Research in Interactive Marketing
+PB  - emerald.com
+DO  - 10.1108/jrim-01-2024-0030
+UR  - https://www.emerald.com/insight/content/doi/10.1108/jrim-01-2024-0030/full/html
+PY  - 2024///
+AB  - … who had watched live streaming from several popular live-streaming platforms to respond to … As the high revenue generated through various live-streaming electronic commerce outlets …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=5844657567990612573&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 17
+ER  - 
+
+TY  - JOUR
+AU  - Gharibshah, Z
+AU  - Zhu, X
+TI  - User response prediction in online advertising
+JF  - aCM Computing Surveys (CSUR)
+PB  - dl.acm.org
+DO  - 10.1145/3446662
+UR  - https://dl.acm.org/doi/abs/10.1145/3446662
+UR  - https://arxiv.org/pdf/2101.02342
+PY  - 2021///
+AB  - … We propose a taxonomy to categorize state-of-the-art user response prediction methods, … the accurate prediction of user response metrics can directly determine the revenue for both …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 76 cites: https://scholar.google.com/scholar?cites=998252324848616685&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 76
+ER  - 
+
+TY  - JOUR
+AU  - Ghosh, M
+AU  - Singhal, DC
+AU  - Wayal, R
+TI  - DeSVQ: Deep learning based streaming video QoE estimation
+JF  - … of the 23rd international conference on …
+PB  - dl.acm.org
+DO  - 10.1145/3491003.3491023
+UR  - https://dl.acm.org/doi/abs/10.1145/3491003.3491023
+UR  - https://www.researchgate.net/profile/Monalisa-Ghosh-7/publication/358091418_DeSVQ_Deep_Learning_Based_Streaming_Video_QoE_Estimation/links/63060eaa61e4553b95356ad2/DeSVQ-Deep-Learning-Based-Streaming-Video-QoE-Estimation.pdf
+PY  - 2022///
+AB  - … better QoE prediction over the existing approaches. … revenue losses to delivery networks due to poor streaming quality. Therefore, network operators aim to provide better streaming …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 15 cites: https://scholar.google.com/scholar?cites=273771026154778286&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 15
+ER  - 
+
+TY  - JOUR
+AU  - Chen, T
+AU  - Tang, S
+AU  - Shao, Z
+AU  - He, J
+AU  - Zhang, X
+AU  - ...
+TI  - Doing well by doing good: The effect of purchasing poverty-alleviation products on consumers' subsequent product preference in live streaming shopping
+JF  - Computers in Human …
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0747563223001048
+PY  - 2023///
+AB  - … 'subsequent product preference in live streaming shopping. The … consumption using real live streaming transaction data. Study … licensing effect in the in live streaming shopping context. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 19 cites: https://scholar.google.com/scholar?cites=5873276607877129811&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 19
+ER  - 
+
+TY  - BOOK
+AU  - Lengyel, D
+TI  - … the Netflix Recommender System Produce Customer Utility?: An Analysis of the Technology Acceptance of the Algorithmic-prediction-based Netflix Recommender …
+PB  - search.proquest.com
+UR  - https://search.proquest.com/openview/32cd9f337af3817c4fba613546fded9c/1?pq-origsite=gscholar&cbl=2026366&diss=y
+PY  - 2021///
+AB  - … and documentaries, Spotify music and podcasts, and YouTube diverse free video content uploaded by private and professional users from music videos, to news live streams, to pirated …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 8 cites: https://scholar.google.com/scholar?cites=16156890646777575409&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 8
+ER  - 
+
+TY  - JOUR
+AU  - Zhong, Y
+AU  - Zhang, Y
+AU  - Luo, M
+AU  - Wei, J
+AU  - Liao, S
+AU  - Tan, KL
+AU  - ...
+TI  - I give discounts, I share information, I interact with viewers: a predictive analysis on factors enhancing college students' purchase intention in a live-streaming …
+JF  - Young …
+PB  - emerald.com
+DO  - 10.1108/YC-08-2021-1367
+UR  - https://www.emerald.com/insight/content/doi/10.1108/YC-08-2021-1367/
+UR  - https://www.researchgate.net/profile/Kim-Tan-11/publication/357811901_I_give_discounts_I_share_information_I_interact_with_viewers_a_predictive_analysis_on_factors_enhancing_college_students'_purchase_intention_in_a_live-streaming_shopping_environment/links/61e0ad739a753545e2cbca36/I-give-discounts-I-share-information-I-interact-with-viewers-a-predictive-analysis-on-factors-enhancing-college-students-purchase-intention-in-a-live-streaming-shopping-environment.pdf
+PY  - 2022///
+AB  - … -streamer constantly uses repetitive marketing language during the live-streaming session, emphasizing the various selling points and offers of the products in the live streaming to …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 101 cites: https://scholar.google.com/scholar?cites=14465889474536559514&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 101
+ER  - 
+
+TY  - JOUR
+AU  - Wang, W
+AU  - Fan, J
+TI  - Topic mining of real-time discussions: what catches the attention of live-streaming esports viewers?
+JF  - European Sport Management Quarterly
+PB  - Taylor &Francis
+DO  - 10.1080/16184742.2022.2117397
+UR  - https://www.tandfonline.com/doi/abs/10.1080/16184742.2022.2117397
+PY  - 2024///
+AB  - … To better understand esports consumer demand, this study derived topics from real-time viewer comments during live streams of two professional esports leagues, King Pro League (…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 24 cites: https://scholar.google.com/scholar?cites=10391156257125389263&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 24
+ER  - 
+
+TY  - JOUR
+AU  - Gudipudi, R
+AU  - Nguyen, S
+AU  - Bein, D
+AU  - ...
+TI  - Improving internet advertising using click–through rate prediction
+JF  - Applied Human Factors …
+PB  - par.nsf.gov
+UR  - https://par.nsf.gov/biblio/10487922
+UR  - https://par.nsf.gov/servlets/purl/10487922
+PY  - 2023///
+AB  - … the right audience, and maximizing revenue. Predicting the accurate probability of a given … engine querying, and mitigating unexpected loss in revenue. The authors in this paper strive …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=16399688891880449335&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 5
+ER  - 
+
+TY  - JOUR
+AU  - Wang, L
+AU  - Wang, Z
+AU  - Wang, X
+AU  - Zhao, Y
+TI  - Assessing word-of-mouth reputation of influencers on B2C live streaming platforms: the role of the characteristics of information source
+JF  - Asia Pacific Journal of Marketing …
+PB  - emerald.com
+DO  - 10.1108/APJML-03-2021-0197
+UR  - https://www.emerald.com/insight/content/doi/10.1108/APJML-03-2021-0197/full/html
+PY  - 2022///
+AB  - … To test the validity of predictions, the samples were categorized into modeling subsamples (… Table 8 presents the prediction results of high word-of-mouth reputation, demonstrating that …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 82 cites: https://scholar.google.com/scholar?cites=4122304552034045500&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 82
+ER  - 
+
+TY  - JOUR
+AU  - Islam, MR
+AU  - Hossain, M
+AU  - Alam, M
+AU  - Khan, MM
+AU  - ...
+TI  - Leveraging Machine Learning for Insights and Predictions in Synthetic E-Commerce Data in the USA: A Comprehensive Analysis
+JF  - Journal of …
+PB  - ecohumanism.co.uk
+UR  - http://www.ecohumanism.co.uk/joe/ecohumanism/article/view/6635
+UR  - http://www.ecohumanism.co.uk/joe/ecohumanism/article/download/6635/6840
+PY  - 2025///
+AB  - The primary purpose of this research was to leverage the potential of machine learning to extract meaningful information out of synthetic e-commerce data to overcome the limitations of …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 14 cites: https://scholar.google.com/scholar?cites=10749224326659115428&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 14
+ER  - 
+
+TY  - PDF
+AU  - Anisah, TN
+AU  - Najmudin, M
+AU  - ...
+TI  - From Interaction to Transaction: Analyzing the Influence of Social Presence on Impulsive Purchasing in Live Streaming Commerce.
+JF  - … Manajemen Teori dan …
+PB  - pdfs.semanticscholar.org
+UR  - https://pdfs.semanticscholar.org/a048/9660e314fa8150ca1e11d5c7c4cb64f5d5f5.pdf
+UR  - https://pdfs.semanticscholar.org/a048/9660e314fa8150ca1e11d5c7c4cb64f5d5f5.pdf
+PY  - 2023///
+AB  - … revenue growth in the e-commerce sector are the introduction of the novel feature known as "live streaming … Based on the PLS prediction test results shown in Table 5, it can be seen …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=7684704751444392621&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 13
+ER  - 
+
+TY  - HTML
+AU  - He, W
+AU  - Jin, C
+TI  - A study on the influence of the characteristics of key opinion leaders on consumers' purchase intention in live streaming commerce: based on dual-systems …
+JF  - Electronic Commerce Research
+PB  - Springer
+DO  - 10.1007/s10660-022-09651-8
+UR  - https://link.springer.com/article/10.1007/s10660-022-09651-8
+UR  - https://link.springer.com/article/10.1007/s10660-022-09651-8
+PY  - 2024///
+AB  - … Nike generated nearly $600 million in annual revenue because of his great impact on the … the broader power of SOR in explanations and predictions, because SOR is not limited to the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 93 cites: https://scholar.google.com/scholar?cites=16458302625459928648&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 93
+ER  - 
+
+TY  - JOUR
+AU  - Sun, P
+AU  - Wang, Y
+AU  - Zhang, M
+AU  - Wu, C
+AU  - Fang, Y
+AU  - ...
+TI  - Collaborative-enhanced prediction of spending on newly downloaded mobile games under consumption uncertainty
+JF  - … Proceedings of the …
+PB  - dl.acm.org
+DO  - 10.1145/3589335.3648297
+UR  - https://dl.acm.org/doi/abs/10.1145/3589335.3648297
+UR  - https://dl.acm.org/doi/pdf/10.1145/3589335.3648297
+PY  - 2024///
+AB  - … revenue for game developers. One approach to this task is to convert LTV prediction into conversion rate(CVR) prediction, … Upon reviewing the spending prediction task, we argue that us…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 10 cites: https://scholar.google.com/scholar?cites=5910314318718340249&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 10
+ER  - 
+
+TY  - JOUR
+AU  - Ye, C
+AU  - Zheng, R
+AU  - Li, L
+TI  - The effect of visual and interactive features of tourism live streaming on tourism consumers' willingness to participate
+JF  - Asia Pacific Journal of Tourism Research
+PB  - Taylor &Francis
+DO  - 10.1080/10941665.2022.2091940
+UR  - https://www.tandfonline.com/doi/abs/10.1080/10941665.2022.2091940
+UR  - https://www.researchgate.net/profile/Chengzhi-Ye/publication/361636083_The_effect_of_visual_and_interactive_features_of_tourism_live_streaming_on_tourism_consumers%27_willingness_to_participate/links/62dfdff23c0ea878875bf47b/The-effect-of-visual-and-interactive-features-of-tourism-live-streaming-on-tourism-consumers-willingness-to-participate.pdf
+PY  - 2022///
+AB  - … The global tourism industry lost $1.3 trillion in revenue in 2020, making it “the worst year in … In order to ensure the rationality of the questionnaire design, a small sample prediction test …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 83 cites: https://scholar.google.com/scholar?cites=16198591036631111845&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 83
+ER  - 
+
+TY  - HTML
+AU  - Barta, S
+AU  - Gurrea, R
+AU  - Flavián, C
+TI  - Telepresence in live-stream shopping: An experimental study comparing Instagram and the metaverse
+JF  - Electronic Markets
+PB  - Springer
+DO  - 10.1007/s12525-023-00643-6
+UR  - https://link.springer.com/article/10.1007/s12525-023-00643-6
+UR  - https://link.springer.com/article/10.1007/s12525-023-00643-6
+PY  - 2023///
+AB  - … of live-stream shopping on followers’ experiences and behaviors on two communication channels (live … were created, a live show on Instagram and a live show in the metaverse. The …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 79 cites: https://scholar.google.com/scholar?cites=18000227990354533424&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 79
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Y
+AU  - Li, Q
+AU  - Zhang, A
+AU  - Zou, L
+AU  - Jiang, Y
+AU  - Xu, Z
+AU  - ...
+TI  - Higher quality live streaming under lower uplink bandwidth: an approach of super-resolution based video coding
+JF  - Proceedings of the 31st …
+PB  - dl.acm.org
+DO  - 10.1145/3458306.3458874
+UR  - https://dl.acm.org/doi/abs/10.1145/3458306.3458874
+PY  - 2021///
+AB  - … for revenue. However, most content providers struggle to provide high quality and low latency live streaming with … control objective online by using predictions in dynamic systems under …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 29 cites: https://scholar.google.com/scholar?cites=6663868267032618402&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 29
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, T
+AU  - Tang, Z
+AU  - Bao, J
+AU  - Ren, F
+TI  - Towards impact of chunk-level characteristics on mobile live streaming performance
+JF  - IEEE Transactions on Mobile …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9894697/
+PY  - 2022///
+AB  - … The booming of mobile live streaming is a consequence of … subscription based revenue models of live streaming [3]. In … Therefore bandwidth prediction should be based on upload rate …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=3142352344680672781&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 4
+ER  - 
+
+TY  - HTML
+AU  - Lin, GY
+AU  - Wang, YS
+AU  - Wang, YM
+AU  - Lee, MH
+TI  - What drives people's intention toward live stream broadcasting
+JF  - Online Information Review
+PB  - emerald.com
+DO  - 10.1108/OIR-10-2020-0466
+UR  - https://www.emerald.com/insight/content/doi/10.1108/OIR-10-2020-0466/full/html
+UR  - https://www.emerald.com/insight/content/doi/10.1108/OIR-10-2020-0466/full/html
+PY  - 2021///
+AB  - … This study enhances our understanding of the determinants of intention toward live stream broadcasting by exploring its relationships with motivations, self-perceived facial …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 47 cites: https://scholar.google.com/scholar?cites=7623554815063307704&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 47
+ER  - 
+
+TY  - JOUR
+AU  - Wan, B
+AU  - Xu, C
+AU  - Mahapatra, RP
+AU  - Selvaraj, P
+TI  - Understanding the cyber-physical system in international stadiums for security in the network from cyber-attacks and adversaries using AI
+JF  - Wireless Personal …
+PB  - Springer
+DO  - 10.1007/s11277-021-08573-2
+UR  - https://link.springer.com/article/10.1007/s11277-021-08573-2
+PY  - 2022///
+AB  - … in the media outlets to draw in revenue for the team and … Live streaming network protection is all operations intended … BRNN-prediction LSTM's accuracy with other prediction methods, …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 29 cites: https://scholar.google.com/scholar?cites=17700191288931652182&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 29
+ER  - 
+
+TY  - JOUR
+AU  - Bandhu, KC
+AU  - Litoriya, R
+AU  - Jain, A
+AU  - Shukla, AV
+AU  - ...
+TI  - An improved technique for stock price prediction on real-time exploiting stream processing and deep learning
+JF  - Multimedia Tools and …
+PB  - Springer
+DO  - 10.1007/s11042-023-17130-x
+UR  - https://link.springer.com/article/10.1007/s11042-023-17130-x
+PY  - 2024///
+AB  - … prediction in real time using deep learning techniques for improvement of stock prediction in … As a result, developing an adequate prediction system that can boost revenues for traders …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=18138708092732592774&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 4
+ER  - 
+
+TY  - JOUR
+AU  - Ho, CI
+AU  - Liu, Y
+AU  - Chen, MC
+TI  - Antecedents and consequences of consumers' attitudes toward live streaming shopping: an application of the stimulus–organism–response paradigm
+JF  - Cogent Business &Management
+PB  - Taylor &Francis
+DO  - 10.1080/23311975.2022.2145673
+UR  - https://www.tandfonline.com/doi/abs/10.1080/23311975.2022.2145673
+UR  - https://www.tandfonline.com/doi/pdf/10.1080/23311975.2022.2145673
+PY  - 2022///
+AB  - … an integrated model for live streaming shopping (LSS) to … stimuli effects within a live streaming commerce context on viewers’ … Data collected from 402 live streaming shoppers of several …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 50 cites: https://scholar.google.com/scholar?cites=10604484300775511245&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 50
+ER  - 
+
+TY  - HTML
+AU  - Ye, M
+AU  - Ching, TC
+TI  - Research and application flow-based live-streaming shopping towards compulsive buying
+JF  - Annals of Operations Research
+PB  - Springer
+DO  - 10.1007/s10479-023-05681-z
+UR  - https://link.springer.com/article/10.1007/s10479-023-05681-z
+UR  - https://link.springer.com/article/10.1007/s10479-023-05681-z
+PY  - 2023///
+AB  - … live streaming are live streaming, video, p2p live streaming, cloud computing, peer to peer, facebook live, … on theory formulation and prediction rather than thorough theory confirmation. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=9287483649880685260&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 9
+ER  - 
+
+TY  - HTML
+AU  - Su, J
+AU  - Wang, D
+AU  - Zhang, F
+AU  - Xu, B
+AU  - Ouyang, Z
+TI  - A multi-criteria group decision-making method for risk assessment of live-streaming E-commerce platform
+JF  - Journal of Theoretical and …
+PB  - mdpi.com
+UR  - https://www.mdpi.com/0718-1876/18/2/57
+UR  - https://www.mdpi.com/0718-1876/18/2/57
+PY  - 2023///
+AB  - … Risk aversion is a common characteristic of all businesses, and choosing a live-streaming e-commerce platform with lower risk can help retailers effectively increase revenue, reduce …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 21 cites: https://scholar.google.com/scholar?cites=16480081616311642423&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 21
+ER  - 
+
+TY  - JOUR
+AU  - Tao, M
+AU  - Alam, F
+AU  - Lahuerta-Otero, E
+AU  - Mengyuan, C
+TI  - Get ready to buy with me: The effect of social presence interaction and social commerce intention on s-commerce live streaming
+JF  - Sage Open
+PB  - journals.sagepub.com
+DO  - 10.1177/21582440241232751
+UR  - https://journals.sagepub.com/doi/abs/10.1177/21582440241232751
+UR  - https://journals.sagepub.com/doi/pdf/10.1177/21582440241232751
+PY  - 2024///
+AB  - … This theoretical foundation supports our predictions, which contend that live streamers’ characteristics and their followers’ social commerce intention toward online purchasing intention …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=6921862911266705541&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 13
+ER  - 
+
+TY  - JOUR
+AU  - Pham, AD
+AU  - Pham, NH
+AU  - Nguyen, MN
+AU  - ...
+TI  - How do live-stream channels shape impulse buying behaviour? Empirical research on Vietnamese youth
+JF  - Asia Pacific Business …
+PB  - Taylor &Francis
+DO  - 10.1080/13602381.2023.2265320
+UR  - https://www.tandfonline.com/doi/abs/10.1080/13602381.2023.2265320
+PY  - 2023///
+AB  - … Finally, the ultimate objective of the study is to provide recommendations for enhancing the contribution of live-streaming platforms to the revenue growth of retailers and e-commerce …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 14 cites: https://scholar.google.com/scholar?cites=4043735563300097240&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 14
+ER  - 
+
+TY  - JOUR
+AU  - Marshall, S
+AU  - Mavromoustakos-Blom, P
+AU  - ...
+TI  - Enabling real-time prediction of in-game deaths through telemetry in counter-strike: Global offensive
+JF  - Proceedings of the 17th …
+PB  - dl.acm.org
+DO  - 10.1145/3555858.3555859
+UR  - https://dl.acm.org/doi/abs/10.1145/3555858.3555859
+UR  - https://dl.acm.org/doi/pdf/10.1145/3555858.3555859
+PY  - 2022///
+AB  - … window, and how can these predictions be used in a live broadcast? This research aims at … The predictions are most influenced by features related to a player’s average in-game death …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=16964446386379417896&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 9
+ER  - 
+
+TY  - JOUR
+AU  - Mi, C
+AU  - Li, M
+AU  - Wulandari, AF
+TI  - Predicting video views of web series based on comment sentiment analysis and improved stacking ensemble model
+JF  - Electronic Commerce Research
+PB  - Springer
+DO  - 10.1007/s10660-022-09642-9
+UR  - https://link.springer.com/article/10.1007/s10660-022-09642-9
+UR  - https://www.researchgate.net/profile/Chuanmin-Mi/publication/366087474_Predicting_video_views_of_web_series_based_on_comment_sentiment_analysis_and_improved_stacking_ensemble_model/links/63daabe0c97bd76a8253e1f3/Predicting-video-views-of-web-series-based-on-comment-sentiment-analysis-and-improved-stacking-ensemble-model.pdf?_sg%5B0%5D=started_experiment_milestone&_sg%5B1%5D=started_experiment_milestone&origin=journalDetail&_rtd=e30%3D
+PY  - 2024///
+AB  - … stacking ensemble model for prediction, which utilizes the … views as a tool to evaluate the revenues of their investment [11]. … An accurate prediction of video views gives helpful feedback …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 10 cites: https://scholar.google.com/scholar?cites=2685775978985747943&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 10
+ER  - 
+
+TY  - JOUR
+AU  - Moon, S
+AU  - Jalali, N
+AU  - Song, R
+TI  - Green-lighting scripts in the movie pre-production stage: An application of consumption experience carryover theory
+JF  - Journal of Business Research
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0148296321008109
+PY  - 2022///
+AB  - … Given this constraint, we provide a procedure of predicting movie revenues in the movie pre-… Toward this end, we integrate two distinct components into our prediction procedure: (1) …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 11 cites: https://scholar.google.com/scholar?cites=2977224216565993113&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 11
+ER  - 
+
+TY  - JOUR
+AU  - Shi, Y
+AU  - Wang, X
+AU  - Zhang, S
+TI  - The development of China's online livestreaming industry and comparative analysis between China and other countries
+JF  - Journal of Internet and Digital Economics
+PB  - emerald.com
+DO  - 10.1108/jide-06-2023-0013
+UR  - https://www.emerald.com/insight/content/doi/10.1108/jide-06-2023-0013/full/html
+UR  - https://www.emerald.com/insight/content/doi/10.1108/jide-06-2023-0013/full/pdf
+PY  - 2023///
+AB  - … livestreaming industry and to make preliminary predictions … main revenue components of the online livestreaming industry… development of the online live streaming industry. The South …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=4897034298332966352&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 7
+ER  - 
+
+TY  - JOUR
+AU  - Kougioumtzidis, G
+AU  - Poulkov, V
+AU  - Zaharis, ZD
+AU  - ...
+TI  - A survey on multimedia services QoE assessment and machine learning-based prediction
+JF  - Ieee …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9706206/
+UR  - https://ieeexplore.ieee.org/iel7/6287639/6514899/09706206.pdf
+PY  - 2022///
+AB  - … streaming services like Netflix, live TV streaming, or Youtube, has sparked new revenue … of a multimedia stream, is the first step towards optimizing mobile streaming service delivery …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 102 cites: https://scholar.google.com/scholar?cites=16248402531700804685&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 102
+ER  - 
+
+TY  - JOUR
+AU  - Singh, KK
+AU  - Makhania, J
+AU  - Mahapatra, M
+TI  - Impact of ratings of content on OTT platforms and prediction of its success rate
+JF  - Multimedia Tools and Applications
+PB  - Springer
+DO  - 10.1007/s11042-023-15887-9
+UR  - https://link.springer.com/article/10.1007/s11042-023-15887-9
+PY  - 2024///
+AB  - … It is also crucial to be informed of the revenue that a particular movie gross based on the movie's ratings. This study’s primary objective is to predict the IMDb and Rotten Tomatoes …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 15 cites: https://scholar.google.com/scholar?cites=5600860645179045698&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 15
+ER  - 
+
+TY  - CITATION
+AU  - Agrawal, A
+AU  - Gans, J
+AU  - Goldfarb, A
+TI  - Prediction machines, updated and expanded: The simple economics of artificial intelligence
+PB  - Harvard Business Press
+UR  - https://antonzitz.com/wp-content/uploads/2020/07/Prediction-Machines_f.pdf
+PY  - 2022///
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 2501 cites: https://scholar.google.com/scholar?cites=8017851609786078141&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 2501
+ER  - 
+
+TY  - HTML
+AU  - Cabeza-Ramírez, LJ
+AU  - Fuentes-García, FJ
+AU  - ...
+TI  - Exploring the emerging domain of research on video game live streaming in web of science: State of the art, changes and trends
+JF  - International Journal of …
+PB  - mdpi.com
+UR  - https://www.mdpi.com/1660-4601/18/6/2917
+UR  - https://www.mdpi.com/1660-4601/18/6/2917
+PY  - 2021///
+AB  - … cultural sector, generating ever-greater revenues and yielding a sophisticated product at the … : how to manage messages [121], the prediction of popular events, the use of emojis [97], or …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 52 cites: https://scholar.google.com/scholar?cites=1192435849947038065&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 52
+ER  - 
+
+TY  - JOUR
+AU  - Yin, J
+AU  - Feng, Y
+AU  - Liu, Y
+TI  - Modeling behavioral dynamics in digital content consumption: An attention-based neural point process approach with applications in video games
+JF  - Marketing Science
+PB  - pubsonline.informs.org
+DO  - 10.1287/mksc.2020.0180
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/mksc.2020.0180
+UR  - https://ira.lib.polyu.edu.hk/bitstream/10397/112419/1/Yin_Modeling_Behavioral_Dynamics.pdf
+PY  - 2025///
+AB  - … (eg, video games and live streaming) is often associated with … of RNN for making predictions, our novel multirepresentational … in-game purchases and higher revenues. Moreover, the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=2394666512997855551&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 7
+ER  - 
+
+TY  - JOUR
+AU  - Sabila, FL
+AU  - Andni, R
+TI  - Live Streaming Strategy on TikTok Shop Media in Increasing Sales of Areta Wholesale Negligee
+JF  - Journal of Social Science Utilizing …
+PB  - research.adra.ac.id
+UR  - https://research.adra.ac.id/index.php/jssut/article/view/597
+UR  - https://research.adra.ac.id/index.php/jssut/article/download/597/352
+PY  - 2023///
+AB  - … the amount of revenue received through this live streaming. the concept of live streaming is the … A new and reliable dual model- and data-driven TOC prediction concept: A TOC logging …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=13046063201908584996&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 7
+ER  - 
+
+TY  - JOUR
+AU  - Chen, JV
+AU  - Pham, DT
+AU  - Tran, STT
+TI  - Building consumer engagement in live streaming on social media: A comparison of Facebook and Instagram live
+JF  - International Journal of Human …
+PB  - Taylor &Francis
+DO  - 10.1080/10447318.2024.2313276
+UR  - https://www.tandfonline.com/doi/abs/10.1080/10447318.2024.2313276
+PY  - 2025///
+AB  - … with over $100 M in revenue moved beyond social media with live video and 53% of … budgets for live streaming activities (IBM &Brandlive, Citation2019). Video streaming accounted for …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 15 cites: https://scholar.google.com/scholar?cites=17553607159917155997&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 15
+ER  - 
+
+TY  - JOUR
+AU  - Xie, L
+AU  - Huang, S
+AU  - Zhang, W
+TI  - Adaptive bitrate algorithm with cross-user based viewport prediction for 360-degree video streaming
+JF  - US Patent 11,310,516
+PB  - Google Patents
+UR  - https://patents.google.com/patent/US11310516B2/en
+UR  - https://patentimages.storage.googleapis.com/35/62/73/67540e44ad9eb7/US11310516.pdf
+PY  - 2022///
+AB  - … ABR process 310 finds the remaining revenue budget as the maximal revenue in the sub-… table and the remaining revenue budget, and then updates the remaining revenue budget. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 2 cites: https://scholar.google.com/scholar?cites=12989227213796109220&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 2
+ER  - 
+
+TY  - JOUR
+AU  - Wang, T
+AU  - Chen, T
+AU  - Ye, Z
+AU  - Lu, Y
+AU  - Yu, H
+TI  - The comprehensive comparison of huya live and twitch
+JF  - 2022 2nd International …
+PB  - atlantis-press.com
+UR  - https://www.atlantis-press.com/proceedings/icemed-22/125975343
+UR  - https://www.atlantis-press.com/article/125975343.pdf
+PY  - 2022///
+AB  - … network live streaming has entered the era of nationwide live … business model, revenue, user analysis, and industry forecast. … According to the prediction of this paper, the future …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=1981682918569683389&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 5
+ER  - 
+
+TY  - JOUR
+AU  - Liu, F
+AU  - Li, Y
+AU  - Song, X
+AU  - Cai, Z
+AU  - Lim, ETK
+AU  - ...
+TI  - Effects of age on live streaming viewer engagement: a dual coding perspective
+JF  - Journal of Management …
+PB  - Taylor &Francis
+DO  - 10.1080/23270012.2022.2156303
+UR  - https://www.tandfonline.com/doi/abs/10.1080/23270012.2022.2156303
+UR  - https://ira.lib.polyu.edu.hk/bitstream/10397/112423/3/Liu_Effects_Live_Streaming.pdf
+PY  - 2022///
+AB  - … able to attract much more attention and revenue than their peers in other categories that … a middle point at 25 can be assigned for prediction. Moreover, multi-class classification can …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 6 cites: https://scholar.google.com/scholar?cites=15173203160507727758&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 6
+ER  - 
+
+TY  - JOUR
+AU  - Bhuiyan, M
+AU  - Rahman, MA
+AU  - ...
+TI  - Advanced Analytics and Machine Learning For Revenue Optimization In The Hospitality Industry: A Comprehensive Review Of Frameworks
+JF  - American …
+PB  - researchinnovationjournal.com
+UR  - https://researchinnovationjournal.com/index.php/AJSRI/article/view/21
+UR  - https://researchinnovationjournal.com/index.php/AJSRI/article/download/21/13
+PY  - 2023///
+AB  - … revenue predictions. Hotels integrating edge analytics reduced data processing times by 40%, enabling immediate response to demand fluctuations and competitor pricing changes. A …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 16 cites: https://scholar.google.com/scholar?cites=7636824273676312607&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 16
+ER  - 
+
+TY  - JOUR
+AU  - Gulmatico, JS
+AU  - Susa, JAB
+AU  - Malbog, MAF
+AU  - ...
+TI  - SpotiPred: A machine learning approach prediction of Spotify music popularity by audio features
+JF  - … on Power, Control …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9776765/
+PY  - 2022///
+AB  - … trillion songs were streamed ondemand, highlighting the cultural significance of music in our lives [1]. Popular, mainstream songs produce the major contributor of the revenue. People …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 27 cites: https://scholar.google.com/scholar?cites=7480622516912573408&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 27
+ER  - 
+
+TY  - HTML
+AU  - Andreotti, D
+AU  - Spiller, M
+AU  - Scrocca, A
+AU  - Bovera, F
+AU  - Rancilio, G
+TI  - Modeling and Analysis of BESS Operations in Electricity Markets: Prediction and Strategies for Day-Ahead and Continuous Intra-Day Markets
+JF  - Sustainability
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2071-1050/16/18/7940
+UR  - https://www.mdpi.com/2071-1050/16/18/7940
+PY  - 2024///
+AB  - … prediction, respectively. This study finds that data-driven techniques outperform reference models in price forecasting and bid acceptance prediction (… generate diverse revenue streams, …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=12250715652704773612&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 12
+ER  - 
+
+TY  - PDF
+AU  - Yee, YK
+AU  - Raheem, M
+TI  - Predicting music popularity using spotify and youtube features
+JF  - Indian Journal of Science and Technology
+PB  - academia.edu
+UR  - https://www.academia.edu/download/107094450/IJST-2021-2332.pdf
+UR  - https://www.academia.edu/download/107094450/IJST-2021-2332.pdf
+PY  - 2022///
+AB  - … , this research promotes the prediction of potential hits from a more … prediction of box office performances in the movie industry and are found to be influential in movie revenue prediction…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=15841197445921427021&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 17
+ER  - 
+
+TY  - JOUR
+AU  - Dalida, MR
+AU  - Aquino, LB
+AU  - Hod, WC
+AU  - ...
+TI  - Music mood prediction based on spotify's audio features using logistic regression
+JF  - 2022 IEEE 14th …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10109396/
+UR  - https://www.researchgate.net/profile/William-Cris-Hod-2/publication/370450676_Music_Mood_Prediction_Based_on_Spotify's_Audio_Features_Using_Logistic_Regression/links/649d4307c41fb852dd3d2f70/Music-Mood-Prediction-Based-on-Spotifys-Audio-Features-Using-Logistic-Regression.pdf
+PY  - 2022///
+AB  - Music influences our mood. Individuals have experienced music personally where their emotions become involved, allowing the tempo or lyrics of the music to impact them. Music not …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=8466933859465252847&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 7
+ER  - 
+
+TY  - JOUR
+AU  - Li, M
+TI  - Research on the prediction of e-commerce platform user churn based on Random Forest model
+JF  - 2022 3rd International Conference on Computer …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10143861/
+PY  - 2022///
+AB  - … However, with the continuous innovation of the form and content of live streaming goods, and … Thus, the prediction research on the loss of ecommerce platform users in this paper has …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=172957072469094491&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 3
+ER  - 
+
+TY  - JOUR
+AU  - Liu, X
+TI  - Dynamic coupon targeting using batch deep reinforcement learning: An application to livestream shopping
+JF  - Marketing Science
+PB  - pubsonline.informs.org
+DO  - 10.1287/mksc.2022.1403
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/mksc.2022.1403
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4146060
+PY  - 2023///
+AB  - … -dollar livestream shopping context. Our BDRL solution increases the platform’s revenue by … We provide the model prediction accuracy in Online Appendix I and the hyperparameters …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 95 cites: https://scholar.google.com/scholar?cites=5142039425034956532&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 95
+ER  - 
+
+TY  - HTML
+AU  - Banjanin, MK
+AU  - Stojčić, M
+AU  - Danilović, D
+AU  - Ćurguz, Z
+AU  - ...
+TI  - Classification and prediction of sustainable quality of experience of telecommunication service users using machine learning models
+JF  - Sustainability
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2071-1050/14/24/17053
+UR  - https://www.mdpi.com/2071-1050/14/24/17053
+PY  - 2022///
+AB  - … that, several models were created for the prediction and classification of QoE i . The … prediction performance was achieved via data augmentation (DA). In this way, the relative prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=4353107938326265468&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 17
+ER  - 
+
+TY  - JOUR
+AU  - Ganesan, E
+AU  - Liem, AT
+AU  - Hwang, IS
+TI  - QoS-aware multicast for crowdsourced 360 live streaming in SDN aided NG-EPON
+JF  - IEEE Access
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9686626/
+UR  - https://ieeexplore.ieee.org/iel7/6287639/6514899/09686626.pdf
+PY  - 2022///
+AB  - … The VR market expects revenue of 108 billion USD until 2021 [9] and VR HMD headsets are … (ie, machine learning prediction DWBA) and services in the proposed architecture. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=8227545441845508534&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 17
+ER  - 
+
+TY  - JOUR
+AU  - Dai, Q
+AU  - Cui, X
+TI  - The influence and moderating effect of trust in streamers in a live streaming shopping environment
+JF  - JUSTC
+PB  - justc.ustc.edu.cn
+DO  - 10.52396/JUSTC-2021-0219
+UR  - https://justc.ustc.edu.cn/article/doi/10.52396/JUSTC-2021-0219
+UR  - https://justc.ustc.edu.cn/en/article/pdf/preview/10.52396/JUSTC-2021-0219.pdf
+PY  - 2022///
+AB  - … As a subfield of e-commerce, live streaming shopping uses social live streaming websites for … Live streaming shopping has expanded rapidly in the past few years, and it is well known …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 27 cites: https://scholar.google.com/scholar?cites=6840677176804690&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 27
+ER  - 
+
+TY  - PDF
+AU  - Lee, P
+AU  - Boehm, K
+AU  - Westcott, K
+TI  - Traditional TV wanes: television is about to dip below half of all UK video viewing
+JF  - 2022 Predictions
+PB  - tdv.motc.gov.qa
+UR  - https://tdv.motc.gov.qa/sites/default/files/2022-01/DI_TMT-predictions-2022_compressed.pdf#page=25
+UR  - https://tdv.motc.gov.qa/sites/default/files/2022-01/DI_TMT-predictions-2022_compressed.pdf#page=25
+PY  - 2021///
+AB  - … new revenue streams via AVOD services, some of which will displace existing services; broadcasters launching stand-alone AVOD services, such as Viacom’s Pluto TV; and the lifting of …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=5661772221881732957&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 3
+ER  - 
+
+TY  - JOUR
+AU  - Yu, T
+AU  - Teoh, AP
+AU  - Bian, Q
+AU  - Liao, J
+AU  - ...
+TI  - What drives purchase intention in live streaming e-commerce? The perspectives of virtual streamers
+JF  - International Journal of …
+PB  - Taylor &Francis
+DO  - 10.1080/10447318.2025.2487721
+UR  - https://www.tandfonline.com/doi/abs/10.1080/10447318.2025.2487721
+UR  - https://www.researchgate.net/profile/Teng-Yu-8/publication/391010837_What_Drives_Purchase_Intention_in_Live_Streaming_E-Commerce_The_Perspectives_of_Virtual_Streamers/links/6807acf1ded4331557363340/What-Drives-Purchase-Intention-in-Live-Streaming-E-Commerce-The-Perspectives-of-Virtual-Streamers.pdf
+PY  - 2025///
+AB  - … The rise of live streaming e-commerce (LSC) platforms has transformed consumer interactions. … Concurrently, the live streaming user base in China has surged to 777 million as of June …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=2076832387891366800&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 5
+ER  - 
+
+TY  - JOUR
+AU  - Zhan, R
+AU  - Pei, C
+AU  - Su, Q
+AU  - Wen, J
+AU  - Wang, X
+AU  - Mu, G
+AU  - ...
+TI  - Deconfounding duration bias in watch-time prediction for video recommendation
+JF  - Proceedings of the 28th …
+PB  - dl.acm.org
+DO  - 10.1145/3534678.3539092
+UR  - https://dl.acm.org/doi/abs/10.1145/3534678.3539092
+UR  - https://dl.acm.org/doi/pdf/10.1145/3534678.3539092
+PY  - 2022///
+AB  - … Benefits in Live Experiments. We further implement our approach in live experiments to … bias, our approach improves watch-time prediction accuracy and contributes to optimized real-…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 96 cites: https://scholar.google.com/scholar?cites=5952399913013746195&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 96
+ER  - 
+
+TY  - JOUR
+AU  - Yuan, D
+AU  - Zhang, W
+AU  - Qiu, Y
+AU  - Huang, H
+AU  - ...
+TI  - Context-aware cross-layer congestion control for large-scale live streaming
+JF  - IEEE/ACM …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10530225/
+PY  - 2024///
+AB  - … experience and subsequently impact revenue positively, it is … systems employed by live streaming services. From our years … low-delay live streaming using throughput predictions,” ACM …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=17906947674746899601&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 4
+ER  - 
+
+TY  - JOUR
+AU  - Laghari, AA
+AU  - Shahid, S
+AU  - Yadav, R
+AU  - ...
+TI  - The state of art and review on video streaming
+JF  - Journal of High …
+PB  - journals.sagepub.com
+DO  - 10.3233/JHS-222087
+UR  - https://journals.sagepub.com/doi/abs/10.3233/JHS-222087
+UR  - https://dl.acm.org/doi/abs/10.3233/JHS-222087
+PY  - 2023///
+AB  - … streaming and increase the revenue for service providers. … Live streaming works likewise to streaming different sorts of … called inter-frame prediction and this inter-frame prediction is …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 40 cites: https://scholar.google.com/scholar?cites=15008628400718874384&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 40
+ER  - 
+
+TY  - JOUR
+AU  - Metso, L
+AU  - Happonen, A
+AU  - Rissanen, M
+TI  - Estimation of user base and revenue streams for novel open data based electric vehicle service and maintenance ecosystem driven platform solution
+JF  - International Congress and …
+PB  - Springer
+DO  - 10.1007/978-3-030-93639-6_34
+UR  - https://link.springer.com/chapter/10.1007/978-3-030-93639-6_34
+PY  - 2021///
+AB  - … perfectly precis future predictions for the calculations [32] of the revenues on the platform, … Another challenge for perfect predictions, is the difficulty to estimate the possible number of …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 8 cites: https://scholar.google.com/scholar?cites=15577596756900496155&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 8
+ER  - 
+
+TY  - JOUR
+AU  - Mallari, K
+AU  - Williams, S
+AU  - Hsieh, G
+TI  - Understanding analytics needs of video game streamers
+JF  - Proceedings of the 2021 CHI Conference …
+PB  - dl.acm.org
+DO  - 10.1145/3411764.3445320
+UR  - https://dl.acm.org/doi/abs/10.1145/3411764.3445320
+UR  - https://www.sprwilliams.com/pubs/mallari-chi2021-streamers.pdf
+PY  - 2021///
+AB  - … This paper begins by discussing prior work on live streaming analytics and … Revenue shows the total revenue gained … Having predictions of viewer behaviors before and during their …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 25 cites: https://scholar.google.com/scholar?cites=14549053041958925699&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 25
+ER  - 
+
+TY  - JOUR
+AU  - Wlömert, N
+AU  - Papies, D
+AU  - Clement, M
+AU  - ...
+TI  - Frontiers: The interplay of user-generated content, content industry revenues, and platform regulation: Quasi-experimental evidence from YouTube
+JF  - Marketing …
+PB  - pubsonline.informs.org
+DO  - 10.1287/mksc.2022.0080
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/mksc.2022.0080
+UR  - https://pubsonline.informs.org/doi/pdf/10.1287/mksc.2022.0080
+PY  - 2024///
+AB  - … To obtain monetary values, we multiply the unit predictions (Table 3, rows III and IV) by the channel-specific earning per unit that artists and labels receive (Table 3, row VII). For paid …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=2704029338143604791&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 17
+ER  - 
+
+TY  - JOUR
+AU  - Akbar, A
+AU  - Agarwal, P
+AU  - Obaid, AJ
+TI  - Recommendation engines-neural embedding to graph-based: Techniques and evaluations
+JF  - International Journal of Nonlinear …
+PB  - ijnaa.semnan.ac.ir
+UR  - https://ijnaa.semnan.ac.ir/article_5941.html
+UR  - https://ijnaa.semnan.ac.ir/article_5941_6edb8a7eae002d050affa3cb76cbba7e.pdf
+PY  - 2022///
+AB  - … baseline model on which our predictions can be judged. Non… produced great results on live streaming queries by utilizing … revenues of a business and providing accurate predictions for …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 27 cites: https://scholar.google.com/scholar?cites=12589568451829886505&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 27
+ER  - 
+
+TY  - JOUR
+AU  - Kolonin, A
+AU  - Raheman, A
+AU  - Vishwas, M
+AU  - Ansari, I
+AU  - ...
+TI  - Causal analysis of generic time series data applied for market prediction
+JF  - … Conference on Artificial …
+PB  - Springer
+DO  - 10.1007/978-3-031-19907-3_4
+UR  - https://link.springer.com/chapter/10.1007/978-3-031-19907-3_4
+UR  - https://arxiv.org/pdf/2204.12928
+PY  - 2022///
+AB  - … agents using the predictions were getting substantially larger revenues than the agents not using the predictions, even though MAPE and DA of these predictions was not exceeding the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=10713575024183560597&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 7
+ER  - 
+
+TY  - JOUR
+AU  - Li, Q
+AU  - Zhao, C
+AU  - Cheng, R
+TI  - How the characteristics of live-streaming environment affect consumer purchase intention: the mediating role of presence and perceived trust
+JF  - IEEE Access
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10309103/
+UR  - https://ieeexplore.ieee.org/iel7/6287639/6514899/10309103.pdf
+PY  - 2023///
+AB  - … e-commerce and live streaming to generate additional revenue streams. As education levels … A multimodal analytics framework for product return prediction in live streaming e-commerce…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 19 cites: https://scholar.google.com/scholar?cites=14226485439839390305&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 19
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Y
+AU  - Tong, X
+AU  - Yang, S
+AU  - Zhou, S
+TI  - Effects of intrinsic and extrinsic cues on customer behavior in live streaming: evidence from an eye-tracking experiment
+JF  - Industrial Management &Data …
+PB  - emerald.com
+DO  - 10.1108/IMDS-10-2022-0606
+UR  - https://www.emerald.com/insight/content/doi/10.1108/IMDS-10-2022-0606/full/html
+PY  - 2023///
+AB  - … cues, this study turned to the live streaming context to present comprehensive interactions. … in live streaming, which may fill in a gap in consumer behavior research in live streaming. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=533527306617194967&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 9
+ER  - 
+
+TY  - JOUR
+AU  - Le, H
+AU  - Wu, J
+AU  - Yu, L
+AU  - Lynn, M
+TI  - A study on Channel Popularity in Twitch
+JF  - arXiv preprint arXiv:2111.05939
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2111.05939
+UR  - https://arxiv.org/pdf/2111.05939
+PY  - 2021///
+AB  - … Gathering Additional Information: Apart from the real-time information gathered from live streams … Predicting the Growth of a Channel Our prediction task involves classifying users with …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=913194209205994159&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 7
+ER  - 
+
+TY  - HTML
+AU  - Wang, K
+TI  - Multifactor prediction model for stock market analysis based on deep learning techniques
+JF  - Scientific Reports
+PB  - nature.com
+UR  - https://www.nature.com/articles/s41598-025-88734-6
+UR  - https://www.nature.com/articles/s41598-025-88734-6
+PY  - 2025///
+AB  - … This article presents a contradictory-factor-based stability prediction model using the sigmoid deep learning paradigm. Sigmoid learning identifies the possible stabilizations of different …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=16222647638369176491&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 7
+ER  - 
+
+TY  - HTML
+AU  - Shi, R
+AU  - Wang, M
+AU  - Qiao, T
+AU  - Shang, J
+TI  - The effects of live streamer's facial attractiveness and product type on consumer purchase intention: An exploratory study with eye tracking technology
+JF  - Behavioral Sciences
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2076-328X/14/5/375
+UR  - https://www.mdpi.com/2076-328X/14/5/375
+PY  - 2024///
+AB  - … It was found that merchants using live streaming saw a 21.8% … , as well as the prediction of emotional responses on individual … revenue of the merchants’ live streaming of products. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=11494498052854500834&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 12
+ER  - 
+
+TY  - JOUR
+AU  - Panimalar, SA
+AU  - Krishnakumar, A
+TI  - A review of churn prediction models using different machine learning and deep learning approaches in cloud environment
+JF  - Journal of Current Science and …
+PB  - ph04.tci-thaijo.org
+UR  - https://ph04.tci-thaijo.org/index.php/JCST/article/view/211
+UR  - https://ph04.tci-thaijo.org/index.php/JCST/article/download/211/12
+PY  - 2023///
+AB  - … for churn prediction and to gain the performance outcomes leading to revenue uplift within the organization. The present study enumerated various review analyses of churn prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=17495050446576821996&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 13
+ER  - 
+
+TY  - PDF
+AU  - Lin, YT
+AU  - Osman, S
+AU  - Cheng, KW
+AU  - Sam, TH
+AU  - ...
+TI  - Factors influencing live-stream shopping behaviour among Malaysian consumers
+JF  - Res Mil. Soc …
+PB  - researchgate.net
+UR  - https://www.researchgate.net/profile/Toong_Hai_Sam2/publication/368363848_Factors_Influencing_Live-stream_Shopping_Behaviour_among_Malaysian_Consumers/links/6433afe54e83cd0e2fa29288/Factors-Influencing-Live-stream-Shopping-Behaviour-among-Malaysian-Consumers.pdf
+UR  - https://www.researchgate.net/profile/Toong_Hai_Sam2/publication/368363848_Factors_Influencing_Live-stream_Shopping_Behaviour_among_Malaysian_Consumers/links/6433afe54e83cd0e2fa29288/Factors-Influencing-Live-stream-Shopping-Behaviour-among-Malaysian-Consumers.pdf
+PY  - 2023///
+AB  - … certain system including able to have better prediction on the utilisation level of new information … to promote their products effectively and boost the revenue of business. They can invite …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=11211928806844330110&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 7
+ER  - 
+
+TY  - JOUR
+AU  - Kim, ST
+AU  - Oh, JH
+TI  - Music intelligence: Granular data and prediction of top ten hit songs
+JF  - Decision Support Systems
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0167923621000452
+PY  - 2021///
+AB  - … of songs, provides opportunities to improve the prediction of top hit songs. Using data on … how the top-10-hit-songs likelihood prediction is improved by acoustic features. We find that …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 36 cites: https://scholar.google.com/scholar?cites=9314383339582887383&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 36
+ER  - 
+
+TY  - JOUR
+AU  - Nguyen, HHC
+AU  - Grzonka, D
+AU  - Khoa, BT
+AU  - Sagar, KVD
+AU  - ...
+TI  - New trends in over the top media service (OTT) web user behaviour analysis and unethical user prediction
+JF  - Mobile Networks and …
+PB  - Springer
+DO  - 10.1007/s11036-023-02214-7
+UR  - https://link.springer.com/article/10.1007/s11036-023-02214-7
+PY  - 2024///
+AB  - … Also, by analyzing the deal transaction, the revenue providers manage the results and the welfare … Also, behavior analysis and service prediction are proposed using this in the currently …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=12153843177527431408&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 5
+ER  - 
+
+TY  - PDF
+AU  - Huang, Y
+AU  - Morozov, I
+TI  - Video advertising by twitch influencers
+JF  - Available at SSRN
+PB  - sics.haas.berkeley.edu
+UR  - https://sics.haas.berkeley.edu/pdf_2022/paper_hm.pdf
+UR  - https://sics.haas.berkeley.edu/pdf_2022/paper_hm.pdf
+PY  - 2022///
+AB  - … to sponsor live streams, we collect daily data on the subscription revenues of individual … We then visualize the averages of these out-of-sample predictions for the same quartile groups …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 15 cites: https://scholar.google.com/scholar?cites=10207874200232361078&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 15
+ER  - 
+
+TY  - JOUR
+AU  - Kou, Q
+AU  - Liao, Y
+TI  - The interaction between introduction strategy and commission format in live-streaming e-commerce
+JF  - RAIRO-Operations Research
+PB  - rairo-ro.org
+UR  - https://www.rairo-ro.org/articles/ro/abs/2025/04/ro240374/ro240374.html
+UR  - https://www.rairo-ro.org/articles/ro/pdf/2025/04/ro240374.pdf
+PY  - 2025///
+AB  - … the reasons for the insufficient revenue of live stream platforms based on the principal-agent … Pamucar, Sustainable-resilient-responsive supply chain with demand prediction: an interval …
+M1  - Query date: 2025-09-09 23:04:29
+ER  - 
+
+TY  - BOOK
+AU  - Duan, M
+AU  - Zhang, Y
+AU  - Zhang, Q
+AU  - Zhang, C
+TI  - Does synchronicity of emotion between steamers and viewers influence consumption? Evidence from live streaming of virtual idols
+PB  - aisel.aisnet.org
+UR  - https://aisel.aisnet.org/hicss-57/dsm/streaming_media/2/
+UR  - https://scholarspace.manoa.hawaii.edu/bitstreams/b5b70c33-813d-46be-89c4-157a4184e4a3/download
+PY  - 2024///
+AB  - … positively influence both watching intentions and boxoffice revenues. On the seller side of the … Then, we performed the multi-classification prediction to distinguish the six emotions: …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=7689864658051529098&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 5
+ER  - 
+
+TY  - JOUR
+AU  - Aithal, PS
+AU  - Prabhu, S
+AU  - Aithal, S
+TI  - Future of higher education through technology prediction and forecasting
+JF  - Poornaprajna International Journal …
+PB  - papers.ssrn.com
+UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4901474
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4901474
+PY  - 2024///
+AB  - … various disciplines to inform predictions and forecasts about the … and prediction of the future of higher education through technology … Factors such as diversified revenue streams, cost …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 53 cites: https://scholar.google.com/scholar?cites=1606563278925199799&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 53
+ER  - 
+
+TY  - JOUR
+AU  - Choi, HBS
+AU  - Sim, J
+AU  - Cho, C
+AU  - Cho, D
+TI  - Beyond Viewership: How Streamer-Viewer Interactivity Shapes Gendered Economy of Live-Streamed Media
+JF  - Available at SSRN 4092684
+PB  - papers.ssrn.com
+UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4092684
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4092684
+PY  - 2022///
+AB  - … Specifically, live-streaming viewers can affect streamers’ earnings by giving streamers … in live-streamed media. Leveraging a proprietary dataset from one of the largest live-streaming …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=8347815727939528997&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 4
+ER  - 
+
+TY  - JOUR
+AU  - Cheng, W
+AU  - Lu, Y
+AU  - Xia, B
+AU  - Cao, J
+AU  - Xu, K
+AU  - Wen, M
+AU  - ...
+TI  - ChorusCVR: Chorus Supervision for Entire Space Post-Click Conversion Rate Modeling
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2502.08277
+UR  - https://arxiv.org/pdf/2502.08277
+PY  - 2025///
+AB  - … task in many recommender systems of revenue businesses, eg, e-… live service validates the efficacy of our ChorusCVR. … In this paper, to alleviate sample selection bias in CVR prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 1 cites: https://scholar.google.com/scholar?cites=5589812008496216213&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 1
+ER  - 
+
+TY  - JOUR
+AU  - Vecchio, M Del
+AU  - Kharlamov, A
+AU  - Parry, G
+AU  - ...
+TI  - Improving productivity in Hollywood with data science: Using emotional arcs of movies to drive product and service innovation in entertainment industries
+JF  - Journal of the …
+PB  - Taylor &Francis
+DO  - 10.1080/01605682.2019.1705194
+UR  - https://www.tandfonline.com/doi/abs/10.1080/01605682.2019.1705194
+UR  - https://www.tandfonline.com/doi/pdf/10.1080/01605682.2019.1705194
+PY  - 2021///
+AB  - … to formulate predictions about what viewers want to see. Such “optimal” content predictions can … Our findings demonstrate that data science can enhance revenue streams (and, thereby …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 53 cites: https://scholar.google.com/scholar?cites=24367658290311367&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 53
+ER  - 
+
+TY  - JOUR
+AU  - Li, P
+AU  - Lee, S
+AU  - Lee, KY
+AU  - Yang, SB
+AU  - Chang, Y
+TI  - What makes viewers engage in live streaming shopping during and after the pandemic: an affordance perspective
+JF  - Service Business
+PB  - Springer
+DO  - 10.1007/s11628-023-00542-y
+UR  - https://link.springer.com/article/10.1007/s11628-023-00542-y
+PY  - 2023///
+AB  - … The next section reviews the literature on live streaming shopping and affordance theory. This study surveyed live streaming shopping users to examine the hypothesis and research …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 6 cites: https://scholar.google.com/scholar?cites=7485190966008636772&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 6
+ER  - 
+
+TY  - PDF
+AU  - Clement, AP
+AU  - Bakabbey, KN
+AU  - Andy, AO
+AU  - ...
+TI  - Live-Streaming Consumer Experience; the Future of E-commerce and Digital Marketing in Africa: Evidence from China.
+JF  - International Journal of …
+PB  - 163.13.102.36
+UR  - http://163.13.102.36:1740/File/Userfiles/0000000030/files/M32N2_4.pdf
+UR  - http://163.13.102.36:1740/File/Userfiles/0000000030/files/M32N2_4.pdf
+PY  - 2021///
+AB  - … in the context of live streaming”? Purchase … livestreaming consumer experience platforms, the revenue model is directed solely by the volume of purchases generated from the streaming …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 8 cites: https://scholar.google.com/scholar?cites=1569268373223571772&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 8
+ER  - 
+
+TY  - JOUR
+AU  - Kaliouby, R el
+AU  - Page, GJ
+AU  - Zijderveld, G
+TI  - Live streaming analytics within a shared digital environment
+JF  - US Patent 11,887,352
+PB  - Google Patents
+UR  - https://patents.google.com/patent/US11887352B2/en
+UR  - https://patentimages.storage.googleapis.com/d1/7d/d8/8be8921544f2ef/US11887352.pdf
+PY  - 2024///
+AB  - US11887352B2 - Live streaming analytics within a shared digital environment - Google Patents US11887352B2 - Live streaming analytics within a shared digital environment - Google …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 22 cites: https://scholar.google.com/scholar?cites=12508928062518402820&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 22
+ER  - 
+
+TY  - JOUR
+AU  - Song, H
+AU  - Park, K
+AU  - Cha, M
+TI  - Finding epic moments in live content through deep learning on collective decisions
+JF  - EPJ Data Science
+PB  - epjds.epj.org
+DO  - 10.1140/epjds/s13688-021-00295-6
+UR  - https://epjds.epj.org/articles/epjdata/abs/2021/01/13688_2021_Article_295/13688_2021_Article_295.html
+UR  - https://link.springer.com/content/pdf/10.1140/epjds/s13688-021-00295-6.pdf
+PY  - 2021///
+AB  - … Live streaming has emerged as a central media consumption behavior. Unlike traditional media channels, modern live streaming … and emoticons in the same space for prediction [28]. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 8 cites: https://scholar.google.com/scholar?cites=7639149970058942972&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 8
+ER  - 
+
+TY  - JOUR
+AU  - Chen, G
+AU  - Xiao, S
+AU  - Zhang, C
+AU  - ...
+TI  - A theory-driven deep learning method for voice chat–based customer response prediction
+JF  - Information Systems …
+PB  - pubsonline.informs.org
+DO  - 10.1287/isre.2022.1196
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/isre.2022.1196
+PY  - 2023///
+AB  - … prediction performance of a black-box deep learning model with theory-driven dynamic satisfaction. Empirical evaluation results demonstrate the advantageous prediction … prediction. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 27 cites: https://scholar.google.com/scholar?cites=4244541100132821270&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 27
+ER  - 
+
+TY  - HTML
+AU  - Huynh-Cam, TT
+AU  - Chen, LS
+AU  - Huynh, KV
+TI  - Learning performance of international students and students with disabilities: Early prediction and feature selection through educational data mining
+JF  - Big Data and Cognitive Computing
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2504-2289/6/3/94
+UR  - https://www.mdpi.com/2504-2289/6/3/94
+PY  - 2022///
+AB  - … Therefore, this study utilized EDM techniques to build prediction models for the academic performance of international students, students with disabilities, and local students based on …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 20 cites: https://scholar.google.com/scholar?cites=1092250671548721383&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 20
+ER  - 
+
+TY  - JOUR
+AU  - Mehala, V
+AU  - Sundar, D
+TI  - A Novel Risk-based Portfolio Optimization with Return Prediction Using Enhanced Heap Optimizer Aided Serial Cascaded Deep Residual Networks
+JF  - International Journal of Uncertainty …
+PB  - World Scientific
+DO  - 10.1142/S0218488525500229
+UR  - https://www.worldscientific.com/doi/abs/10.1142/S0218488525500229
+PY  - 2025///
+AB  - … prediction of stock markets even more complicated. The stock market price prediction is essential to determine the futuristic revenues … The processing of streaming live data is a different …
+M1  - Query date: 2025-09-09 23:04:29
+ER  - 
+
+TY  - JOUR
+AU  - Tian, Y
+AU  - Zhou, K
+AU  - Pelleg, D
+TI  - What and how long: Prediction of mobile app engagement
+JF  - ACM Transactions on Information Systems …
+PB  - dl.acm.org
+DO  - 10.1145/3464301
+UR  - https://dl.acm.org/doi/abs/10.1145/3464301
+UR  - https://arxiv.org/pdf/2106.01490
+PY  - 2021///
+AB  - … prediction problem—can we predict simultaneously what app the user will use next and how long he/she will stay on that app? We propose several strategies for this joint prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 45 cites: https://scholar.google.com/scholar?cites=2018117394772684152&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 45
+ER  - 
+
+TY  - JOUR
+AU  - Yun, J
+AU  - Kwak, W
+AU  - Kim, J
+TI  - Multi datasource LTV user representation (MDLUR)
+JF  - Proceedings of the 29th ACM SIGKDD …
+PB  - dl.acm.org
+DO  - 10.1145/3580305.3599871
+UR  - https://dl.acm.org/doi/abs/10.1145/3580305.3599871
+PY  - 2023///
+AB  - … strive to enhance their revenue streams and improve player ac… The growing focus on LTV, which quantifies the revenue a … LTV prediction tasks, a novel stride for enhanced prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 5 cites: https://scholar.google.com/scholar?cites=7391675797273444023&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 5
+ER  - 
+
+TY  - CITATION
+AU  - Agrawal, A
+AU  - Gans, J
+AU  - Goldfarb, A
+TI  - Power and prediction: The disruptive economics of artificial intelligence
+PB  - Harvard Business Press
+PY  - 2022///
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 181 cites: https://scholar.google.com/scholar?cites=6225304069410927042&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 181
+ER  - 
+
+TY  - JOUR
+AU  - Chong, AYW
+AU  - Khaw, KW
+AU  - Yeong, WC
+AU  - ...
+TI  - Customer churn prediction of telecom company using machine learning algorithms
+JF  - Journal of Soft …
+PB  - publisher.uthm.edu.my
+UR  - https://publisher.uthm.edu.my/ojs/index.php/jscdm/article/view/13625
+UR  - https://publisher.uthm.edu.my/ojs/index.php/jscdm/article/download/13625/5959
+PY  - 2023///
+AB  - We can’t escape the fact that using telecommunications has become a significant part of our everyday lives. Since the Covid-19 pandemic, the telecommunication industry has become …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 11 cites: https://scholar.google.com/scholar?cites=14862598918709231587&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 11
+ER  - 
+
+TY  - PDF
+AU  - Çimen, A
+AU  - Kayis, E
+TI  - A Longitudinal Model for Song Popularity Prediction.
+JF  - DATA
+PB  - scitepress.org
+UR  - https://www.scitepress.org/PublishedPapers/2021/106077/106077.pdf
+UR  - https://www.scitepress.org/PublishedPapers/2021/106077/106077.pdf
+PY  - 2021///
+AB  - … music streaming services on preventing piracy (Stone, 2020). In 2020, half of the revenue of … 70 million songs were available in the leading music stream service, Spotify, with a market …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=9968210034219019331&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 4
+ER  - 
+
+TY  - PDF
+AU  - Chan, TJ
+AU  - Han, J
+AU  - Roslan, SN
+AU  - ...
+TI  - Predictions of Netflix binge-watching behaviour among university students during movement control order
+JF  - … , Language and Culture
+PB  - university.segi.edu.my
+UR  - https://university.segi.edu.my/wp-content/uploads/sites/3/2023/10/202.-Predictions-of-Netflix-Binge-watching-Behaviour-among-University-Students-during-Movement-Control-Order.pdf
+UR  - https://university.segi.edu.my/wp-content/uploads/sites/3/2023/10/202.-Predictions-of-Netflix-Binge-watching-Behaviour-among-University-Students-during-Movement-Control-Order.pdf
+PY  - 2022///
+AB  - Streaming media like Netflix has become a mainstream trend for people to have fun and relax during the Covid-19 pandemic, and numerous studies found that college students and …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 6 cites: https://scholar.google.com/scholar?cites=5069359699130803617&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 6
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Y
+TI  - Research on the Selection of the most Popular Product Categories in TikTok based on Linear Regression
+JF  - SHS Web of Conferences
+PB  - shs-conferences.org
+UR  - https://www.shs-conferences.org/articles/shsconf/abs/2024/01/shsconf_icdeba2023_04006/shsconf_icdeba2023_04006.html
+UR  - https://www.shs-conferences.org/articles/shsconf/pdf/2024/01/shsconf_icdeba2023_04006.pdf
+PY  - 2024///
+AB  - … indicators such as prediction error and confidence … live viewers. To conduct the analysis, this project collected data on the number of live viewers and sales for a sample of live streams …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=9668908245362473351&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - CITATION
+AU  - Désiré, KK
+AU  - Francis, KA
+AU  - Kouassi, KH
+AU  - ...
+TI  - Fractional rider deep long short term memory network for workload prediction-based distributed resource allocation using spark in cloud gaming
+JF  - …
+PB  - Scientific Research Publishing
+PY  - 2021///
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 10 cites: https://scholar.google.com/scholar?cites=12021374914514268111&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 10
+ER  - 
+
+TY  - JOUR
+AU  - Komathi, A
+AU  - Lenin, J
+AU  - Asha, S
+AU  - Suresh, A
+AU  - ...
+TI  - Cloud Computing's Effect on Video Games Streaming
+JF  - 2023 2nd …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10404378/
+UR  - https://www.researchgate.net/profile/A-Suresh-3/publication/377743675_Cloud_Computing's_Effect_on_Video_Games_Streaming/links/6616196043f8df018deafb14/Cloud-Computings-Effect-on-Video-Games-Streaming.pdf
+PY  - 2023///
+AB  - … Developers may now try out new revenue streams like … , and streamlining the prediction process. Improving data … is essential for enhancing the prediction process. These linked …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 55 cites: https://scholar.google.com/scholar?cites=1691105112299951264&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 55
+ER  - 
+
+TY  - JOUR
+AU  - Sun, W
+AU  - Yang, Z
+AU  - Wang, Y
+AU  - Zhang, Z
+AU  - Wang, Z
+AU  - Li, Y
+AU  - ...
+TI  - Adaptive: Adaptive Domain Mining for Fine-grained Domain Adaptation Modeling
+JF  - arXiv preprint arXiv …
+PB  - arxiv.org
+UR  - https://arxiv.org/abs/2412.08198
+UR  - https://arxiv.org/pdf/2412.08198?
+PY  - 2024///
+AB  - … We also deployed 𝐴𝑑𝑎𝑝𝑡𝑖𝑣𝑒2 in the live streaming … , bringing a 2.3% increase in revenue and a 2.5% increase in … , CTR prediction task as shown in Eq 17) predictions and compute …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 28 cites: https://scholar.google.com/scholar?cites=913118357228721893&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 28
+ER  - 
+
+TY  - JOUR
+AU  - Plumley, D
+AU  - Serbera, JP
+AU  - Wilson, R
+TI  - Too big to fail? Accounting for predictions of financial distress in English professional football clubs
+JF  - Journal of Applied Accounting …
+PB  - emerald.com
+DO  - 10.1108/JAAR-05-2020-0095
+UR  - https://www.emerald.com/insight/content/doi/10.1108/JAAR-05-2020-0095/full/html
+UR  - https://shura.shu.ac.uk/27518/2/JAAR%20Final%20Accepted%20Article%20File%2030.10.2020.pdf
+PY  - 2021///
+AB  - Purpose This paper analyses English Premier League (EPL) and English Football League (EFL) championship clubs during the period 2002–2019 to anticipate financial distress with …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 60 cites: https://scholar.google.com/scholar?cites=91673662813130141&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 60
+ER  - 
+
+TY  - HTML
+AU  - Zhang, X
+AU  - Li, L
+TI  - Assessing the quality of experience in wireless networks for multimedia applications: A comprehensive analysis utilizing deep learning-based techniques
+JF  - Heliyon
+PB  - cell.com
+UR  - https://www.cell.com/heliyon/fulltext/S2405-8440(24)06382-5
+UR  - https://www.cell.com/heliyon/fulltext/S2405-8440(24)06382-5
+PY  - 2024///
+AB  - … Simultaneously, to ensure the revenue of video providers, the prediction of QoE is gradually … this paper to quantify the prediction accuracy and evaluate the prediction monotonicity of the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=281400864748683960&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - JOUR
+AU  - Mohamad, A
+AU  - Hassanein, HS
+TI  - Preemptive prediction-based placement of time-critical sfcs with vnf sharing at the edge
+JF  - IEEE Transactions on Network …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10571597/
+UR  - https://www.queenstrl.ca/uploads/4/6/3/1/4631596/preemptive_prediction-based_placement_of_time-critical_sfcs_with_vnf_sharing_at_the_edge.pdf
+PY  - 2024///
+AB  - … lost revenue for CSPs. To address such costly rejections, we propose PPPS, a preemptive prediction-… their resource utilization efficiently and increase revenue. The PPPS scheme, in …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=12480863776079529616&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - JOUR
+AU  - Wang, F
+AU  - Liu, J
+AU  - Zhang, C
+AU  - Sun, L
+AU  - Hwang, K
+TI  - Intelligent edge learning for personalized crowdsourced livecast: Challenges, opportunities, and solutions
+JF  - IEEE Network
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9355041/
+UR  - https://www2.cs.sfu.ca/~jcliu/Papers/IntelligentEdge21.pdf
+PY  - 2021///
+AB  - … Live (https://www.youtube.com/live), Twitch Tv (https://www.twitch. tv/), and Douyu (https://www.douyu.com/), with billion dollars of revenue … has the lowest prediction errors for both …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 16 cites: https://scholar.google.com/scholar?cites=9379863683995448650&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 16
+ER  - 
+
+TY  - JOUR
+AU  - Khan, MA
+AU  - Baccour, E
+AU  - Chkirbene, Z
+AU  - Erbad, A
+AU  - ...
+TI  - A survey on mobile edge computing for video streaming: Opportunities and challenges
+JF  - IEEE …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/9941155/
+UR  - https://ieeexplore.ieee.org/iel7/6287639/6514899/09941155.pdf
+PY  - 2022///
+AB  - … In the following, we categorize the live streaming by application … prediction and the learning of the viewers’ preferences through either AI or mathematical studies. However, prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 107 cites: https://scholar.google.com/scholar?cites=17005078653481777981&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 107
+ER  - 
+
+TY  - JOUR
+AU  - Jenny, SE
+AU  - Brock, T
+AU  - Scholz, TM
+AU  - Cote, AC
+AU  - ...
+TI  - The Future of Esports
+JF  - … Handbook of Esports
+PB  - taylorfrancis.com
+DO  - 10.4324/9781003410591-70
+UR  - https://www.taylorfrancis.com/chapters/edit/10.4324/9781003410591-70/future-esports-seth-jenny-tom-brock-tobias-scholz-amanda-cote-nicolas-besombes
+PY  - 2024///
+AB  - … But first a brief overview of past predictions of esports’ future … platforms &publishers create more livestreaming- first titles (… While offering new revenue streams, NFTs face considerable …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=2140366426680720845&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - JOUR
+AU  - Zaki, K
+TI  - Implementing dynamic revenue management in hotels during Covid-19: value stream and wavelet coherence perspectives
+JF  - International Journal of Contemporary Hospitality …
+PB  - emerald.com
+DO  - 10.1108/IJCHM-08-2021-1043
+UR  - https://www.emerald.com/insight/content/doi/10.1108/IJCHM-08-2021-1043/full/html
+UR  - https://www.researchgate.net/profile/Karam-Zaki/publication/358644813_Implementing_dynamic_revenue_management_in_hotels_during_Covid-19_value_stream_and_wavelet_coherence_perspectives/links/62185cb9d548144b00b8ff60/Implementing-dynamic-revenue-management-in-hotels-during-Covid-19-value-stream-and-wavelet-coherence-perspectives.pdf?_sg%5B0%5D=started_experiment_milestone&origin=journalDetail
+PY  - 2022///
+AB  - … Demand predictions impact the effective management of revenue sources due to the hotel service’s unique characteristics. Demand forecasting ensures the smooth running of …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 49 cites: https://scholar.google.com/scholar?cites=17754121234488997229&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 49
+ER  - 
+
+TY  - PDF
+AU  - Hanandeh, R
+AU  - Hanandeh, A
+AU  - Hanandeh, R
+AU  - ...
+TI  - The effect of entrepreneurial orientation dimensions on E-marketing capability toward social media application: A case study on YouTube live stream
+JF  - Turkish Journal of …
+PB  - researchgate.net
+UR  - https://www.researchgate.net/profile/Ahmad-Hanandeh-2/publication/354599927_The_Effect_of_Entrepreneurial_Orientation_Dimensions_on_E-_Marketing_Capability_toward_Social_Media_Application_A_Case_Study_on_YouTube_Live_Stream/links/6141ae44dabce51cf4522302/The-Effect-of-Entrepreneurial-Orientation-Dimensions-on-E-Marketing-Capability-toward-Social-Media-Application-A-Case-Study-on-YouTube-Live-Stream.pdf
+UR  - https://www.researchgate.net/profile/Ahmad-Hanandeh-2/publication/354599927_The_Effect_of_Entrepreneurial_Orientation_Dimensions_on_E-_Marketing_Capability_toward_Social_Media_Application_A_Case_Study_on_YouTube_Live_Stream/links/6141ae44dabce51cf4522302/The-Effect-of-Entrepreneurial-Orientation-Dimensions-on-E-Marketing-Capability-toward-Social-Media-Application-A-Case-Study-on-YouTube-Live-Stream.pdf
+PY  - 2021///
+AB  - … The proactiveness in the organization leads to learn new customer preferences earlier than the competition, and prediction new models lead to new products ahead of competitors [52]. […
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 8 cites: https://scholar.google.com/scholar?cites=15487499315174712960&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 8
+ER  - 
+
+TY  - JOUR
+AU  - Li, Y
+AU  - Basha, N Kamal
+AU  - Ng, SI
+AU  - Lin, Q
+TI  - What makes viewers loyal toward streamers? A relationship building perspective and the gender difference
+JF  - Asia Pacific Journal of Marketing …
+PB  - emerald.com
+DO  - 10.1108/apjml-10-2023-1015
+UR  - https://www.emerald.com/insight/content/doi/10.1108/apjml-10-2023-1015/full/html
+PY  - 2024///
+AB  - … This paper contributes to the live streaming commerce literature by integrating swift guanxi, … The weaker final predictions can be attributed to the challenges of heterogeneity, such as …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 10 cites: https://scholar.google.com/scholar?cites=4018087534438084896&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 10
+ER  - 
+
+TY  - PDF
+AU  - French, E
+TI  - 13 “We Play Dungeons &Dragons!”: How Actual Play Live Streams Have (Re) shaped the D&D Gaming Community
+JF  - Real life in real time: live streaming culture/edited by …
+PB  - mediarep.org
+UR  - https://mediarep.org/server/api/core/bitstreams/0952eacd-5999-4eed-8bd7-1b3f5e75b83d/content#page=220
+UR  - https://mediarep.org/server/api/core/bitstreams/0952eacd-5999-4eed-8bd7-1b3f5e75b83d/content#page=220
+PY  - 2023///
+AB  - … -game events, character motivations, and predictions surrounding wider narrative trajectory. … new revenues that actual play’s popularity has generated, it shows that these live streams …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=14348338903173360720&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 7
+ER  - 
+
+TY  - BOOK
+AU  - Ryu, S
+TI  - ByteDance: TikTok and Douyin in Online Streaming Wars
+PB  - sk.sagepub.com
+UR  - https://sk.sagepub.com/cases/skpromo/GnwV24/bytedance-tiktok-and-douyin-in-online-streaming-wars
+PY  - 2022///
+AB  - … With a vision for the global market, he combined the two predictions to … Live streaming may generate a new revenue model for ByteDance, such as advertising during live streaming. In …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=6260906721905581095&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 7
+ER  - 
+
+TY  - HTML
+AU  - Moriarty, P
+TI  - Modern Methods of Prediction
+JF  - Encyclopedia
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2673-8392/3/2/37
+UR  - https://www.mdpi.com/2673-8392/3/2/37
+PY  - 2023///
+AB  - … Modern methods for prediction include trend extrapolation, the Delphi method, mathematical … Finally, this entry looks at the future of prediction, and concludes that despite progress in …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 4 cites: https://scholar.google.com/scholar?cites=10931567081159413080&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 4
+ER  - 
+
+TY  - JOUR
+AU  - Fan, J
+AU  - Peng, L
+AU  - Chen, T
+AU  - Cong, G
+TI  - Regulation strategy for behavioral integrity of live streamers: From the perspective of the platform based on evolutionary game in China
+JF  - Electronic Markets
+PB  - Springer
+DO  - 10.1007/s12525-024-00698-z
+UR  - https://link.springer.com/article/10.1007/s12525-024-00698-z
+PY  - 2024///
+AB  - … the platform, thus allowing the live streamer and the platform to realize actual revenue. … live streaming regulation by focusing on the regulation of live streamer integrity, considering the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=8541881675294514060&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 9
+ER  - 
+
+TY  - JOUR
+AU  - Dhiman, DB
+TI  - A Paradigm Shift in the Entertainment Industry in the Digital Age: A Critical Review
+JF  - Available at SSRN 4479247
+PB  - papers.ssrn.com
+UR  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4479247
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4479247
+PY  - 2023///
+AB  - … Revenue Models: The primary revenue streams for the … and features like hashtags, live streaming, and stories facilitate … and predictions indicate the continued growth of streaming, the …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=12727998929836308191&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 17
+ER  - 
+
+TY  - HTML
+AU  - Khan, T
+AU  - Sherazi, HHR
+AU  - Ali, M
+AU  - Letchmunan, S
+AU  - Butt, UM
+TI  - Deep learning-based growth prediction system: A use case of China agriculture
+JF  - Agronomy
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2073-4395/11/8/1551
+UR  - https://www.mdpi.com/2073-4395/11/8/1551
+PY  - 2021///
+AB  - … of live. There are plenty of economic benefits for fruit production including revenue generation, … A consideration of publicly available data for fruit prediction can improve the prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 29 cites: https://scholar.google.com/scholar?cites=11765785477670035813&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 29
+ER  - 
+
+TY  - HTML
+AU  - Schäfers, A
+AU  - Bougioukos, V
+AU  - Karamatzanis, G
+AU  - ...
+TI  - Prediction-led prescription: Optimal Decision-Making in times of turbulence and business performance improvement
+JF  - Journal of Business …
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0148296324003096
+UR  - https://www.sciencedirect.com/science/article/pii/S0148296324003096
+PY  - 2024///
+AB  - … prediction? Most scholars and practitioners would argue that a good forecast drives an optimal decision, thus promoting the concept of prediction-… We corroborate the stream of literature …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 9 cites: https://scholar.google.com/scholar?cites=12031235233759711578&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 9
+ER  - 
+
+TY  - JOUR
+AU  - Memon, ZA
+AU  - Hussain, SM
+TI  - Predicting movie success based on pre-released features
+JF  - Multimedia Tools and Applications
+PB  - Springer
+DO  - 10.1007/s11042-023-16319-4
+UR  - https://link.springer.com/article/10.1007/s11042-023-16319-4
+PY  - 2024///
+AB  - … the actual revenue prediction that would … prediction could have been better if the sources were heterogeneous. Although pre-production, this research also does not cater the prediction …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 3 cites: https://scholar.google.com/scholar?cites=16087808541325669184&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 3
+ER  - 
+
+TY  - JOUR
+AU  - Yu, H
+AU  - Ming, Z
+AU  - Wang, C
+AU  - Taleb, T
+TI  - Network slice mobility for 6g networks by exploiting user and network prediction
+JF  - ICC 2023-IEEE International …
+PB  - ieeexplore.ieee.org
+UR  - https://ieeexplore.ieee.org/abstract/document/10279739/
+UR  - https://oulurepo.oulu.fi/bitstream/handle/10024/46674/nbnfioulu-202312123667.pdf?sequence=1
+PY  - 2023///
+AB  - … user and network prediction as the auxiliary … prediction-based network slice mobility scheme in a simulated environment and compare its performance in terms of system costs, revenues…
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 10 cites: https://scholar.google.com/scholar?cites=14050849929017602496&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 10
+ER  - 
+
+TY  - JOUR
+AU  - Yang, CT
+AU  - Chen, TY
+AU  - Kristiani, E
+AU  - Wu, SF
+TI  - The implementation of data storage and analytics platform for big data lake of electricity usage with spark
+JF  - The Journal of Supercomputing
+PB  - Springer
+DO  - 10.1007/s11227-020-03505-6
+UR  - https://link.springer.com/article/10.1007/s11227-020-03505-6
+PY  - 2021///
+AB  - … suggestions, revenue predictions, logistics optimization and automated labeling of products. … the prediction and actual values, we use the MAPE test to verify the accuracy of prediction. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 40 cites: https://scholar.google.com/scholar?cites=18281038266615099739&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2021): 40
+ER  - 
+
+TY  - PDF
+AU  - Adibah, R
+AU  - Sufiati, M
+TI  - Analysis of purchasing intention in the fashion industry: Enhancing product sales through live commerce streaming
+JF  - International Journal of Current …
+PB  - pdfs.semanticscholar.org
+UR  - https://pdfs.semanticscholar.org/df8b/7cfbba5a71791b9b970301ada682f58b24f7.pdf
+UR  - https://pdfs.semanticscholar.org/df8b/7cfbba5a71791b9b970301ada682f58b24f7.pdf
+PY  - 2024///
+AB  - … by generating around US$4.792 billion in revenue in 2019. The strong … losses due to live streaming or live commerce, with issues … between the constructs used for prediction. A VIF value …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 13 cites: https://scholar.google.com/scholar?cites=18252955911045327982&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 13
+ER  - 
+
+TY  - JOUR
+AU  - Rachman, A
+AU  - Efawati, Y
+AU  - Anmoel, JT
+TI  - Understanding The Role Of Fomo (Fear Of Missing Out) In Impulse Purchase For Smes
+JF  - Riset: Jurnal Aplikasi …
+PB  - ejournal.ibik.ac.id
+UR  - http://ejournal.ibik.ac.id/index.php/riset/article/view/2109
+UR  - https://ejournal.ibik.ac.id/index.php/riset/article/download/2109/106
+PY  - 2024///
+AB  - … on impulse buying through live streaming among e-commerce … discounts also significantly affect live streaming, which, in … for more accurate and valid model predictions. The goal was to …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 19 cites: https://scholar.google.com/scholar?cites=11837001547814813911&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2024): 19
+ER  - 
+
+TY  - BOOK
+AU  - Nguyen, L
+TI  - User Value Prediction under Zero-Inflated and Long-Tailed Distributions in Mobile Advertising
+PB  - aaltodoc.aalto.fi
+UR  - https://aaltodoc.aalto.fi/items/947a7fd5-e626-4f34-969c-7f3058e294a6
+UR  - https://aaltodoc.aalto.fi/bitstreams/99065e1d-a917-4da6-80ee-605bdd00117c/download
+PY  - 2025///
+AB  - … In Figure 9, when we include all installs and compare them with the final predictions, where the rate of non revenue generating users is 99%, we observe that the model consistently …
+M1  - Query date: 2025-09-09 23:04:29
+ER  - 
+
+TY  - JOUR
+AU  - Shi, Y
+AU  - Li, X
+AU  - ZhouGong, S
+AU  - Li, X
+AU  - ...
+TI  - Precise Marketing Classification of Agricultural Products for E‐Commerce Live Broadcast Platform Using Clustering
+JF  - Mobile Information …
+PB  - Wiley Online Library
+DO  - 10.1155/2022/1062938
+UR  - https://onlinelibrary.wiley.com/doi/abs/10.1155/2022/1062938
+UR  - https://onlinelibrary.wiley.com/doi/pdf/10.1155/2022/1062938
+PY  - 2022///
+AB  - … Big data is the backbone of analytics and prediction. Big data … Farmers can increase their revenue and wealth by watching … Through the use of live streaming, this essay will examine …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 8 cites: https://scholar.google.com/scholar?cites=1453801663133129601&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 8
+ER  - 
+
+TY  - JOUR
+AU  - Hossain, MS
+AU  - Mohaimin, MDR
+AU  - Alam, S
+AU  - ...
+TI  - Ai-powered fault prediction and optimization in new energy vehicles (nevs) for the us market
+JF  - Journal of …
+PB  - al-kindipublishers.org
+UR  - https://al-kindipublishers.org/index.php/jcsts/article/view/8553
+UR  - https://al-kindipublishers.org/index.php/jcsts/article/download/8553/7254
+PY  - 2025///
+AB  - … AI-driven fault prediction models brought into play would greatly raise the level of impact that can be … Interpretation of the model's predictions is important in fault management strategies …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 17 cites: https://scholar.google.com/scholar?cites=1916426467333377363&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 17
+ER  - 
+
+TY  - JOUR
+AU  - Liu, J
+AU  - Liu, Y
+TI  - Asymmetric impact of matching technology on influencer marketing: Implications for platform revenue
+JF  - Marketing Science
+PB  - pubsonline.informs.org
+DO  - 10.1287/mksc.2023.0211
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/mksc.2023.0211
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3801991
+PY  - 2025///
+AB  - … Our model makes the following predictions: First, the platform’s revenue may decline as the … campaign via creating short videos or live streaming. For example, famous Chinese …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 12 cites: https://scholar.google.com/scholar?cites=12770734484743074683&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 12
+ER  - 
+
+TY  - JOUR
+AU  - Chen, N
+AU  - Hu, M
+TI  - Frontiers in service science: Data-driven revenue management: The interplay of data, model, and decisions
+JF  - Service Science
+PB  - pubsonline.informs.org
+DO  - 10.1287/serv.2023.0322
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/serv.2023.0322
+UR  - https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4324972
+PY  - 2023///
+AB  - … prediction for new products and improves the revenue significantly for the company. The tree-based prediction … media such as short videos or live streaming all introduce novel forms of …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 27 cites: https://scholar.google.com/scholar?cites=2934169806068936815&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 27
+ER  - 
+
+TY  - PDF
+AU  - Alaros, E
+AU  - Marjani, M
+AU  - Shafiq, DA
+AU  - ...
+TI  - Predicting consumption intention of consumer relationship management users using deep learning techniques: A review
+JF  - Indonesian Journal of …
+PB  - ejournal.kjpupi.id
+UR  - https://ejournal.kjpupi.id/index.php/ijost/article/download/21/17
+UR  - https://ejournal.kjpupi.id/index.php/ijost/article/download/21/17
+PY  - 2023///
+AB  - … articles that use Deep learning models for the prediction of the consumption intention and classifies the features that support the easy prediction. Lack of research on the role of deep …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 14 cites: https://scholar.google.com/scholar?cites=5355909632605537405&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 14
+ER  - 
+
+TY  - JOUR
+AU  - Chaudhry, A
+AU  - Wang, Y
+AU  - Ouyang, E
+TI  - Community gifting and recipients' engagement with peers and influencers: Evidence from natural experiments on Twitch
+JF  - Journal of Interactive …
+PB  - journals.sagepub.com
+DO  - 10.1177/10949968241257891
+UR  - https://journals.sagepub.com/doi/abs/10.1177/10949968241257891
+PY  - 2025///
+AB  - … building and validate predictions of reciprocity theory in the novel live streaming setting, in … impact on platforms’ bottom lines as an additional revenue stream, it is unclear what, if any, …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 6 cites: https://scholar.google.com/scholar?cites=8827015759050248577&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 6
+ER  - 
+
+TY  - JOUR
+AU  - Kolbeinsson, A
+AU  - Shukla, N
+AU  - Gupta, A
+AU  - ...
+TI  - Galactic air improves ancillary revenues with dynamic personalized pricing
+JF  - … Journal on Applied …
+PB  - pubsonline.informs.org
+DO  - 10.1287/inte.2021.1105
+UR  - https://pubsonline.informs.org/doi/abs/10.1287/inte.2021.1105
+PY  - 2022///
+AB  - … and personalization of ancillaries to achieve improved revenues, using the very rich context available in a live shop to provide better predictions and recommendations. As no two …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 10 cites: https://scholar.google.com/scholar?cites=3097081282815817864&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 10
+ER  - 
+
+TY  - HTML
+AU  - Jin, P
+AU  - Li, G
+AU  - Xiong, W
+TI  - Deterrence or conformity?—An analysis of digital economy taxpayer compliance behavior based on prospect theory
+JF  - Frontiers in Psychology
+PB  - frontiersin.org
+DO  - 10.3389/fpsyg.2022.967715
+UR  - https://www.frontiersin.org/articles/10.3389/fpsyg.2022.967715/full
+UR  - https://www.frontiersin.org/articles/10.3389/fpsyg.2022.967715/full
+PY  - 2022///
+AB  - … , and labor incomes into the operating revenues of their sole … management of the online live streaming industry were loose … live streamers is consistent with the predictions of the model. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 11 cites: https://scholar.google.com/scholar?cites=5243672259132236915&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2022): 11
+ER  - 
+
+TY  - HTML
+AU  - Uruqi, A
+AU  - Viktoratos, I
+TI  - Exploiting Spiking Neural Networks for Click-Through Rate Prediction in Personalized Online Advertising Systems
+JF  - Forecasting
+PB  - mdpi.com
+UR  - https://www.mdpi.com/2571-9394/7/3/38
+UR  - https://www.mdpi.com/2571-9394/7/3/38
+PY  - 2025///
+AB  - … user engagement, and increasing overall revenue. CTR prediction is a central component of … by testing the efficacy of SNNs for CTR prediction, focusing on their accuracy and energy …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 1 cites: https://scholar.google.com/scholar?cites=16119205908317700167&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2025): 1
+ER  - 
+
+TY  - JOUR
+AU  - Singh, M
+AU  - Kumar, A
+TI  - A critical political economy perspective on Indian television: STAR, hotstar, and live sports streaming
+JF  - tripleC: Communication, Capitalism &Critique. Open …
+PB  - triple-c.at
+UR  - https://triple-c.at/index.php/tripleC/article/view/1395
+UR  - https://triple-c.at/index.php/tripleC/article/download/1395/1486
+PY  - 2023///
+AB  - … how the emergence of live sports streaming has affected the … Keeping the focus on sports live-streaming services, we study … , media assure them of the most reliable revenue stream. …
+M1  - Query date: 2025-09-09 23:04:29
+M1  - 7 cites: https://scholar.google.com/scholar?cites=18289805606592469473&as_sdt=2005&sciodt=2007&hl=en
+N1  - Cited By (since 2023): 7
+ER  - 
+
